@@ -1,0 +1,7 @@
+Category: laptop
+ROM protocol: SPI
+ROM socketed: no
+Flashrom support: y
+Release year: 2017
+Vendor name: Lenovo
+Board name: Yoga 710-14IKB

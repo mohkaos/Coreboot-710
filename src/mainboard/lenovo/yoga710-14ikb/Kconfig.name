@@ -1,0 +1,2 @@
+config BOARD_LENOVO_YOGA710_14IKB
+	bool "Yoga 710-14IKB"

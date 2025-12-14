@@ -1,0 +1,60 @@
+config BOARD_LENOVO_YOGA710_14IKB
+	select BOARD_ROMSIZE_KB_8192
+	select DRIVERS_I2C_GENERIC
+	select DRIVERS_I2C_HID
+	select HAVE_ACPI_RESUME
+	select HAVE_ACPI_TABLES
+	select INTEL_GMA_HAVE_VBT
+	select INTEL_LPSS_UART_FOR_CONSOLE
+	select MAINBOARD_HAS_LIBGFXINIT
+	select GFX_GMA_PANEL_1_ON_EDP
+	select NO_UART_ON_SUPERIO
+	select SUPERIO_ITE_IT8528E
+	select SOC_INTEL_COMMON_BLOCK_HDA_VERB
+	select SOC_INTEL_KABYLAKE
+	select SPD_READ_BY_WORD
+	select SYSTEM_TYPE_LAPTOP
+	# NOTE: EC_ACPI intentionally NOT selected - causes build failure
+
+if BOARD_LENOVO_YOGA710_14IKB
+
+config MAINBOARD_DIR
+	default "lenovo/yoga710-14ikb"
+
+config MAINBOARD_PART_NUMBER
+	default "Yoga 710-14IKB"
+
+config MAINBOARD_FAMILY
+	string
+	default "Yoga 710"
+
+config MAX_CPUS
+	int
+	default 4
+
+config DIMM_MAX
+	default 2
+
+config DIMM_SPD_SIZE
+	default 512
+
+config VGA_BIOS_ID
+	string
+	default "8086,5916"
+
+config UART_FOR_CONSOLE
+	int
+	default 2
+
+config MAINBOARD_PCI_SUBSYSTEM_VENDOR_ID
+	hex
+	default 0x17aa
+
+config MAINBOARD_PCI_SUBSYSTEM_DEVICE_ID
+	hex
+	default 0x381d
+
+config CBFS_SIZE
+	default 0x600000
+
+endif # BOARD_LENOVO_YOGA710_14IKB

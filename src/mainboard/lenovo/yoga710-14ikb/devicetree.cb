@@ -1,0 +1,109 @@
+chip soc/intel/skylake
+	register "eist_enable" = "1"
+	register "s0ix_enable" = "1"
+
+	# Power limits (15W TDP for i5-7200U)
+	register "power_limits_config" = "{
+		.tdp_pl1_override = 15,
+		.tdp_pl2_override = 25,
+		.psys_pmax = 45,
+        }"
+
+	# Serial I/O
+	register "SerialIoDevMode" = "{
+		[PchSerialIoIndexI2C0] = PchSerialIoPci,
+		[PchSerialIoIndexI2C1] = PchSerialIoPci,
+		[PchSerialIoIndexI2C2] = PchSerialIoDisabled,
+		[PchSerialIoIndexI2C3] = PchSerialIoDisabled,
+		[PchSerialIoIndexI2C4] = PchSerialIoDisabled,
+		[PchSerialIoIndexI2C5] = PchSerialIoDisabled,
+		[PchSerialIoIndexSpi0] = PchSerialIoDisabled,
+		[PchSerialIoIndexSpi1] = PchSerialIoDisabled,
+		[PchSerialIoIndexUart0] = PchSerialIoPci,
+		[PchSerialIoIndexUart1] = PchSerialIoDisabled,
+		[PchSerialIoIndexUart2] = PchSerialIoSkipInit,
+	}"
+
+	# USB2 ports
+	register "usb2_ports" = "{
+		[0] = USB2_PORT_MID(OC_SKIP),
+		[1] = USB2_PORT_MID(OC_SKIP),
+		[2] = USB2_PORT_MID(OC_SKIP),
+		[3] = USB2_PORT_MID(OC_SKIP),
+	}"
+
+	# USB3 ports
+	register "usb3_ports" = "{
+		[0] = USB3_PORT_DEFAULT(OC_SKIP),
+		[1] = USB3_PORT_DEFAULT(OC_SKIP),
+	}"
+
+	# SATA
+	register "SataSalpSupport" = "1"
+	register "SataPortsEnable[0]" = "1"
+
+	# PCIe
+	register "PcieRpClkReqSupport[5]" = "1"
+	register "PcieRpClkReqNumber[5]" = "2"
+	register "PcieRpClkReqSupport[8]" = "1"
+	register "PcieRpClkReqNumber[8]" = "3"
+
+	device domain 0 on
+		device ref system_agent on end
+		device ref igpu on end
+		device ref sa_thermal on end
+		device ref south_xhci on end
+		device ref thermal on end
+		device ref i2c0 on end
+		device ref i2c1 on end
+		device ref heci1 off end
+		device ref sata on end
+		device ref uart0 on end
+		device ref uart2 on end
+		device ref pcie_rp6 on end
+		device ref pcie_rp9 on end
+
+		device ref lpc_espi on
+			# =============================================
+			# IT8528E Embedded Controller / SuperIO
+			# =============================================
+#			chip superio/ite/it8528e
+#				# Keyboard Controller (LDN 0x06)
+#				device pnp 2e.6 on
+#					io 0x60 = 0x60
+#					io 0x62 = 0x64
+#					irq 0x70 = 1
+#				end
+#				# Mouse Controller (LDN 0x05)
+#				device pnp 2e.5 on
+#					irq 0x70 = 12
+#				end
+#				# Power Management Channel 1 (LDN 0x11)
+#				device pnp 2e.11 on
+#					io 0x60 = 0x62
+#					io 0x62 = 0x66
+#					irq 0x70 = 1
+#				end
+#				# Disable unused logical devices
+#				device pnp 2e.1 off end   # COM1
+#				device pnp 2e.2 off end   # COM2
+#				device pnp 2e.4 off end   # System Wake-Up
+#				device pnp 2e.a off end   # Consumer IR
+#				device pnp 2e.f off end   # Shared Memory/Flash
+#				device pnp 2e.10 off end  # RTC Timer
+#				device pnp 2e.12 off end  # PMC2
+#				device pnp 2e.13 off end  # SPI
+#				device pnp 2e.14 off end  # PECI
+#				device pnp 2e.17 off end  # PMC3
+#				device pnp 2e.18 off end  # PMC4
+#				device pnp 2e.19 off end  # PMC5
+#			end # it8528e
+		end # lpc_espi
+
+		device ref p2sb on end
+		device ref pmc on end
+		device ref hda on end
+		device ref smbus on end
+		device ref fast_spi on end
+	end
+end

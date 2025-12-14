@@ -1,0 +1,1883 @@
+tests/Makefile.mk:31: No system cmocka, build from 3rdparty instead...
+Updating git submodules.
+    HOSTCC     nvramtool/cli/nvramtool.o
+    HOSTCC     nvramtool/cli/opts.o
+    HOSTCC     nvramtool/cmos_lowlevel.o
+    HOSTCC     nvramtool/cmos_ops.o
+    HOSTCC     nvramtool/common.o
+    HOSTCC     nvramtool/compute_ip_checksum.o
+    HOSTCC     nvramtool/hexdump.o
+    HOSTCC     nvramtool/input_file.o
+    HOSTCC     nvramtool/layout.o
+    HOSTCC     nvramtool/accessors/layout-common.o
+    HOSTCC     nvramtool/accessors/layout-text.o
+    HOSTCC     nvramtool/accessors/layout-bin.o
+    HOSTCC     nvramtool/lbtable.o
+    HOSTCC     nvramtool/reg_expr.o
+    HOSTCC     nvramtool/cbfs.o
+    HOSTCC     nvramtool/accessors/cmos-mem.o
+    HOSTCC     cbfstool/fmaptool.o
+    HOSTCC     cbfstool/cbfs_sections.o
+    HOSTCC     cbfstool/fmap_from_fmd.o
+    HOSTCC     cbfstool/fmd.o
+    HOSTCC     cbfstool/fmap.o
+    HOSTCC     cbfstool/kv_pair.o
+    HOSTCC     cbfstool/valstr.o
+    HOSTCC     util/sconfig/lex.yy.o
+    HOSTCC     util/sconfig/sconfig.tab.o
+    HOSTCC     nvramtool/nvramtool (link)
+    HOSTCC     util/sconfig/main.o
+    GEN        build.h
+    GCC        libgnat-x86_32/lib/gnat/a-unccon.o
+    GCC        libgnat-x86_32/lib/gnat/ada.o
+    GCC        libgnat-x86_32/lib/gnat/g-souinf.o
+    GCC        libgnat-x86_32/lib/gnat/gnat.o
+tests/Makefile.mk:31: No system cmocka, build from 3rdparty instead...
+    GCC        libgnat-x86_32/lib/gnat/i-c.o
+    GCC        libgnat-x86_32/lib/gnat/interfac.o
+    GCC        libgnat-x86_32/lib/gnat/s-atacco.o
+    GCC        libgnat-x86_32/lib/gnat/s-imenne.o
+    GCC        libgnat-x86_32/lib/gnat/s-maccod.o
+    GCC        libgnat-x86_32/lib/gnat/s-parame.o
+    GCC        libgnat-x86_32/lib/gnat/s-stoele.o
+    GCC        libgnat-x86_32/lib/gnat/s-unstyp.o
+    GCC        libgnat-x86_32/lib/gnat/system.o
+    OPTION     option_table.h
+    HOSTCC     cbfstool/fmd_parser.o
+    HOSTCC     cbfstool/fmd_scanner.o
+    HOSTCC     cbfstool/rmodtool.o
+    HOSTCC     cbfstool/rmodule.o
+    HOSTCC     cbfstool/common.o
+    HOSTCC     cbfstool/elfheaders.o
+    HOSTCC     cbfstool/xdr.o
+    HOSTCC     util/sconfig/sconfig (link)
+#
+# No change to /home/Moh_Kaos/coreboot-710/coreboot/.config
+#
+tests/Makefile.mk:31: No system cmocka, build from 3rdparty instead...
+    AR         libgnat-x86_32/libgnat.a
+    SCONFIG    mainboard/lenovo/yoga710/devicetree.cb
+    CREATE     build/mainboard/lenovo/yoga710/cbfs-file.jW70pl.out (from /home/Moh_Kaos/coreboot-710/coreboot/.config)
+    MICROCODE  cpu_microcode_blob.bin
+3rdparty/intel-microcode/intel-ucode/06-4e-03 3rdparty/intel-microcode/intel-ucode/06-8e-09 3rdparty/intel-microcode/intel-ucode/06-8e-0a
+    OPTION     cmos_layout.bin
+tests/Makefile.mk:31: No system cmocka, build from 3rdparty instead...
+    Fetching new commits from https://github.com/mrchromebox/edk2
+Create FSP component file 'build/Fsp_S.fd'
+Create FSP component file 'build/Fsp_M.fd'
+Create FSP component file 'build/Fsp_T.fd'
+    HOSTCC     cbfstool/cbfstool.o
+    HOSTCC     cbfstool/cbfs_image.o
+    HOSTCC     cbfstool/cbfs-mkstage.o
+build/auto.conf:2630:notice: override: reassigning to symbol DEFAULT_SCREEN_ROTATION
+    HOSTCC     cbfstool/cbfs-mkpayload.o
+    HOSTCC     cbfstool/partitioned_file.o
+    HOSTCC     cbfstool/platform_fixups.o
+    Checking out edk2 revision origin/uefipayload_2508
+    HOSTCC     cbfstool/cbfs_private.o
+    HOSTCC     cbfstool/fsp_relocate.o
+HEAD is now at 7428a7033f EcAcpiBatteryStatus/ChromeEC: Support direct LPC memmap access
+    HOSTCC     cbfstool/linux_trampoline.o
+    HOSTCC     cbfstool/cbfs-payload-linux.o
+EDK2: Checking uuid-dev:    HOSTCC     cbfstool/compress.o
+    HOSTCC     cbfstool/lz4.o
+    Found!
+EDK2: Checking nasm:        Found!
+EDK2: Checking imagemagick: Found!
+   ##### edk2 Build Summary #####
+    HOSTCC     cbfstool/lz4hc.o
+   Repository:     https://github.com/mrchromebox/edk2
+    HOSTCC     cbfstool/lz4frame.o
+   Branch:         origin/uefipayload_2508
+   Packages path:  /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox
+ 
+   Option:         BOOTLOADER=COREBOOT 
+   Option:         BOOTSPLASH_IMAGE=TRUE 
+   Option:         BUILD_ARCH=X64 
+   Option:         DISABLE_SERIAL_TERMINAL=TRUE 
+   Option:         PLATFORM_BOOT_TIMEOUT=2 
+   Option:         PRIORITIZE_INTERNAL=TRUE 
+   Option:         PS2_KEYBOARD_ENABLE=TRUE 
+   Option:         SD_MMC_TIMEOUT=10000 
+   Option:         SIO_BUS_ENABLE=TRUE 
+   Payload:        UefiPayloadPkg/UefiPayloadPkg.dsc 
+   Pcd:            gEfiMdeModulePkgTokenSpaceGuid.PcdAcpiDefaultOemId=COREv4 
+   Pcd:            gEfiMdeModulePkgTokenSpaceGuid.PcdConOutColumn=0 
+   Pcd:            gEfiMdeModulePkgTokenSpaceGuid.PcdConOutRow=0 
+   Pcd:            gEfiMdeModulePkgTokenSpaceGuid.PcdPcieResizableBarSupport=TRUE 
+   Pcd:            gEfiMdeModulePkgTokenSpaceGuid.PcdSetupConOutColumn=0 
+   Pcd:            gEfiMdeModulePkgTokenSpaceGuid.PcdSetupConOutRow=0 
+   Pcd:            gEfiMdePkgTokenSpaceGuid.PcdPciExpressBaseAddress=0xe0000000 
+   Pcd:            gEfiMdePkgTokenSpaceGuid.PcdPciExpressBaseSize=0x10000000 
+   Pcd:            gUefiCpuPkgTokenSpaceGuid.PcdCpuCoreCrystalClockFrequency=24000000 
+   Pcd:            gUefiCpuPkgTokenSpaceGuid.PcdFirstTimeWakeUpAPsBySipi=FALSE
+   Build:          Quiet
+   Build:          Silent
+   Toolchain:      GCC 
+    HOSTCC     cbfstool/xxhash.o
+    HOSTCC     cbfstool/lz4_wrapper.o
+    HOSTCC     cbfstool/lzma.o
+    HOSTCC     cbfstool/LzFind.o
+    HOSTCC     cbfstool/LzmaDec.o
+    HOSTCC     cbfstool/LzmaEnc.o
+    MAKE       /home/Moh_Kaos/coreboot-710/coreboot/vboot_lib/libvboot_host.a
+   IFDTOOL
+    HOSTCC     cbfstool/fmaptool (link)
+    IFDTOOL    -p sklkbl -F build/fmap-template.fmd 3rdparty/blobs/mainboard/lenovo/yoga710/descriptor.bin
+File 3rdparty/blobs/mainboard/lenovo/yoga710/descriptor.bin is 4096 bytes
+Wrote layout to build/fmap-template.fmd
+    CC         bootblock/arch/x86/gdt_init.o
+    CC         bootblock/arch/x86/id.o
+    CC         bootblock/cpu/x86/early_reset.o
+    CC         bootblock/cpu/x86/entry16.o
+    CC         bootblock/cpu/x86/entry32.o
+    FMAP       build/util/cbfstool/fmaptool -h build/fmap_config.h build/fmap.fmd build/fmap.fmap
+SUCCESS: Wrote 350 bytes to file 'build/fmap.fmap' (and generated header)
+The sections containing CBFSes are: COREBOOT
+    CC         bootblock/soc/intel/common/block/cpu/car/cache_as_ram.o
+    CC         romstage/arch/x86/assembly_entry.o
+    CC         romstage/arch/x86/boot.o
+    CP         romstage/arch/x86/car.ld
+    CC         romstage/arch/x86/cf9_reset.o
+    CC         romstage/arch/x86/cpu_common.o
+    CC         romstage/arch/x86/gdt_init.o
+    CC         romstage/arch/x86/memcpy.o
+    CP         romstage/arch/x86/memlayout.ld
+    CC         romstage/arch/x86/memmove_32.o
+    CC         romstage/arch/x86/memset.o
+    CC         romstage/arch/x86/mmap_boot.o
+    CC         romstage/arch/x86/post.o
+    CC         romstage/arch/x86/postcar_loader.o
+    CC         romstage/arch/x86/romstage.o
+    CC         romstage/arch/x86/timestamp.o
+    CC         romstage/commonlib/bsd/cbfs_mcache.o
+    CC         romstage/commonlib/bsd/cbfs_private.o
+    CC         romstage/commonlib/bsd/elog.o
+vboot SHA256 built with tight loops (slower, smaller code size)
+    CC            cgpt/cgpt_add.o
+    CC         romstage/commonlib/bsd/gcd.o
+    CC         romstage/commonlib/bsd/ipchksum.o
+    CC         romstage/commonlib/bsd/lz4_wrapper.o
+    CC         romstage/commonlib/bsd/string.o
+    CC         romstage/commonlib/iobuf.o
+    CC         romstage/commonlib/list.o
+    CC         romstage/commonlib/mem_pool.o
+    CC            cgpt/cgpt_boot.o
+    CC         romstage/commonlib/rational.o
+    CC         romstage/commonlib/region.o
+    CC         romstage/console/console.o
+    CC         romstage/console/die.o
+    CC            cgpt/cgpt_common.o
+    CC         romstage/console/init.o
+    CC         romstage/console/post.o
+    CC         romstage/console/printk.o
+    CC         romstage/console/vsprintf.o
+    CC         romstage/console/vtxprintf.o
+    CC         romstage/cpu/intel/car/romstage.o
+    CC         romstage/cpu/intel/common/common_init.o
+    CC         romstage/cpu/intel/microcode/microcode.o
+    CC         romstage/cpu/x86/cache/cache.o
+    CC         romstage/cpu/x86/lapic/boot_cpu.o
+Loading previous configuration from /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/Conf/BuildEnv.sh
+WORKSPACE: /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace
+EDK_TOOLS_PATH: /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools
+CONF_PATH: /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/Conf
+    CC         romstage/cpu/x86/lapic/lapic.o
+make[2]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools'
+make -C Source/C
+make[3]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C'
+    CC         romstage/cpu/x86/mtrr/debug.o
+    CC         romstage/cpu/x86/mtrr/earlymtrr.o
+    CC         romstage/cpu/x86/mtrr/mtrrlib.o
+    CC         romstage/cpu/x86/name/name.o
+    CC            cgpt/cgpt_create.o
+    CC         romstage/cpu/x86/pae/pgtbl.o
+python3 ./Makefiles/GnuMakeUtils.py md .
+    CC         romstage/cpu/x86/smm/tseg_region.o
+    CC         romstage/cpu/x86/tsc/delay_tsc.o
+Directory . already exists.make -C Common
+make[4]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/Common'
+    CC            cgpt/cgpt_edit.o
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/Common'
+make -C BrotliCompress
+    CC         romstage/device/device_const.o
+make[4]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/BrotliCompress'
+    CC         romstage/device/dram/ddr3.o
+    CC         romstage/device/dram/ddr4.o
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/BrotliCompress'
+make -C VfrCompile
+    CC            cgpt/cgpt_find.o
+make[4]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/VfrCompile'
+    CC         romstage/device/dram/ddr_common.o
+    CC         romstage/device/dram/rcd.o
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/VfrCompile'
+make -C EfiRom
+    CC         romstage/device/i2c.o
+make[4]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/EfiRom'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/EfiRom'
+make -C GenFfs
+make[4]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/GenFfs'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/GenFfs'
+make -C GenFv
+make[4]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/GenFv'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/GenFv'
+make -C GenFw
+make[4]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/GenFw'
+    CC         romstage/device/mmio.o
+    CC         romstage/device/pci_early.o
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/GenFw'
+make -C GenSec
+make[4]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/GenSec'
+    CC            cgpt/cgpt_prioritize.o
+    CC         romstage/device/pci_ops.o
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/GenSec'
+make -C GenCrc32
+make[4]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/GenCrc32'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/GenCrc32'
+make -C LzmaCompress
+make[4]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/LzmaCompress'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/LzmaCompress'
+make -C TianoCompress
+make[4]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/TianoCompress'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/TianoCompress'
+make -C VolInfo
+make[4]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/VolInfo'
+    CC         romstage/drivers/i2c/designware/dw_i2c.o
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/VolInfo'
+make -C DevicePath
+make[4]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/DevicePath'
+    CC         romstage/drivers/intel/fsp2_0/cbmem.o
+    CC         romstage/drivers/intel/fsp2_0/debug.o
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C/DevicePath'
+Finished building BaseTools C Tools with HOST_ARCH=X64
+make[3]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/C'
+make -C Source/Python
+make[3]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/Python'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Source/Python'
+make -C Tests
+make[3]: Entering directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Tests'
+python3 RunTests.py
+    CC         romstage/drivers/intel/fsp2_0/hand_off_block.o
+    CC         romstage/drivers/intel/fsp2_0/header_display.o
+    CC            cgpt/cgpt_repair.o
+    CC         romstage/drivers/intel/fsp2_0/hob_display.o
+    CC            cgpt/cgpt_show.o
+testHelp (TianoCompress.Tests) ...     CC            firmware/2lib/2common.o
+ok
+testRandomDataCycles (TianoCompress.Tests) ...     CC         romstage/drivers/intel/fsp2_0/hob_verify.o
+    CC         romstage/drivers/intel/fsp2_0/memory_init.o
+    CC         romstage/drivers/intel/fsp2_0/mma_core.o
+    CC            firmware/2lib/2context.o
+    CC         romstage/drivers/intel/fsp2_0/save_mrc_data.o
+    CC         romstage/drivers/intel/fsp2_0/upd_display.o
+    CC            firmware/2lib/2crc8.o
+    CC            firmware/2lib/2crypto.o
+    CC         romstage/drivers/intel/fsp2_0/util.o
+    CC         romstage/drivers/mrc_cache/mrc_cache.o
+    CC            firmware/2lib/2hmac.o
+    CC         romstage/drivers/pc80/pc/i8254.o
+ok
+test_AmlToC_AmlToC (CheckPythonSyntax.Tests) ... ok
+test_AutoGen_AutoGen (CheckPythonSyntax.Tests) ... ok
+test_AutoGen_AutoGenWorker (CheckPythonSyntax.Tests) ... ok
+test_AutoGen_BuildEngine (CheckPythonSyntax.Tests) ... ok
+test_AutoGen_DataPipe (CheckPythonSyntax.Tests) ... ok
+test_AutoGen_GenC (CheckPythonSyntax.Tests) ... ok
+test_AutoGen_GenDepex (CheckPythonSyntax.Tests) ...     CC         romstage/drivers/pc80/rtc/mc146818rtc.o
+ok
+test_AutoGen_GenMake (CheckPythonSyntax.Tests) ...     CC         romstage/drivers/pc80/rtc/mc146818rtc_boot.o
+ok
+test_AutoGen_GenPcdDb (CheckPythonSyntax.Tests) ...     CC            firmware/2lib/2nvstorage.o
+    CC         romstage/drivers/pc80/vga/vga.o
+ok
+test_AutoGen_GenVar (CheckPythonSyntax.Tests) ... ok
+test_AutoGen_IdfClassObject (CheckPythonSyntax.Tests) ... ok
+test_AutoGen_IncludesAutoGen (CheckPythonSyntax.Tests) ... ok
+test_AutoGen_InfSectionParser (CheckPythonSyntax.Tests) ... ok
+test_AutoGen_ModuleAutoGen (CheckPythonSyntax.Tests) ...     CC         romstage/drivers/pc80/vga/vga_font_8x16.o
+ok
+test_AutoGen_ModuleAutoGenHelper (CheckPythonSyntax.Tests) ...     CC         romstage/drivers/pc80/vga/vga_io.o
+ok
+test_AutoGen_PlatformAutoGen (CheckPythonSyntax.Tests) ...     CC         romstage/drivers/pc80/vga/vga_palette.o
+    CC         romstage/drivers/spi/bitbang.o
+ok
+test_AutoGen_StrGather (CheckPythonSyntax.Tests) ... ok
+test_AutoGen_UniClassObject (CheckPythonSyntax.Tests) ...     CC         romstage/drivers/spi/boot_device_rw_nommap.o
+ok
+test_AutoGen_ValidCheckingInfoObject (CheckPythonSyntax.Tests) ... ok
+test_AutoGen_WorkspaceAutoGen (CheckPythonSyntax.Tests) ... ok
+test_AutoGen___init__ (CheckPythonSyntax.Tests) ... ok
+test_BPDG_BPDG (CheckPythonSyntax.Tests) ... ok
+test_BPDG_GenVpd (CheckPythonSyntax.Tests) ... ok
+test_BPDG_StringTable (CheckPythonSyntax.Tests) ... ok
+test_BPDG___init__ (CheckPythonSyntax.Tests) ... ok
+test_Capsule_GenerateCapsule (CheckPythonSyntax.Tests) ...     CC         romstage/drivers/spi/flashconsole.o
+    CC         romstage/drivers/spi/spi-generic.o
+ok
+test_Capsule_GenerateWindowsDriver (CheckPythonSyntax.Tests) ...     CC         romstage/drivers/spi/spi_flash.o
+    CC            firmware/2lib/2recovery_reasons.o
+ok
+test_Capsule_WindowsCapsuleSupportHelper (CheckPythonSyntax.Tests) ... ok
+test_CommonDataClass_CommonClass (CheckPythonSyntax.Tests) ... ok
+test_CommonDataClass_DataClass (CheckPythonSyntax.Tests) ... ok
+test_CommonDataClass_Exceptions (CheckPythonSyntax.Tests) ... ok
+    CC         romstage/drivers/wifi/generic/generic.o
+test_CommonDataClass_FdfClass (CheckPythonSyntax.Tests) ... ok
+test_CommonDataClass___init__ (CheckPythonSyntax.Tests) ... ok
+test_Common_BuildToolError (CheckPythonSyntax.Tests) ... ok
+test_Common_BuildVersion (CheckPythonSyntax.Tests) ... ok
+test_Common_DataType (CheckPythonSyntax.Tests) ... ok
+test_Common_Edk2_Capsule_FmpPayloadHeader (CheckPythonSyntax.Tests) ... ok
+test_Common_Edk2_Capsule___init__ (CheckPythonSyntax.Tests) ... ok
+test_Common_Edk2___init__ (CheckPythonSyntax.Tests) ... ok
+test_Common_EdkLogger (CheckPythonSyntax.Tests) ...     CC         romstage/ec/acpi/ec.o
+ok
+test_Common_Expression (CheckPythonSyntax.Tests) ...     CC         romstage/ec/intel/board_id.o
+ok
+test_Common_GlobalData (CheckPythonSyntax.Tests) ... ok
+test_Common_LongFilePathOs (CheckPythonSyntax.Tests) ... ok
+test_Common_LongFilePathOsPath (CheckPythonSyntax.Tests) ... ok
+test_Common_LongFilePathSupport (CheckPythonSyntax.Tests) ... ok
+test_Common_Misc (CheckPythonSyntax.Tests) ...     CC         romstage/lib/boot_device.o
+    CC            firmware/2lib/2rsa.o
+ok
+test_Common_MultipleWorkspace (CheckPythonSyntax.Tests) ... ok
+test_Common_Parsing (CheckPythonSyntax.Tests) ... ok
+test_Common_RangeExpression (CheckPythonSyntax.Tests) ...     CC         romstage/lib/bootmode.o
+ok
+test_Common_StringUtils (CheckPythonSyntax.Tests) ... ok
+test_Common_TargetTxtClassObject (CheckPythonSyntax.Tests) ... ok
+test_Common_ToolDefClassObject (CheckPythonSyntax.Tests) ...     CC         romstage/lib/cbfs.o
+ok
+test_Common_Uefi_Capsule_CapsuleDependency (CheckPythonSyntax.Tests) ... ok
+test_Common_Uefi_Capsule_FmpAuthHeader (CheckPythonSyntax.Tests) ...     CC         romstage/lib/cbmem_common.o
+ok
+test_Common_Uefi_Capsule_FmpCapsuleHeader (CheckPythonSyntax.Tests) ... ok
+test_Common_Uefi_Capsule_UefiCapsuleHeader (CheckPythonSyntax.Tests) ... ok
+test_Common_Uefi_Capsule___init__ (CheckPythonSyntax.Tests) ... ok
+test_Common_Uefi___init__ (CheckPythonSyntax.Tests) ...     CC         romstage/lib/cbmem_console.o
+ok
+test_Common_VariableAttributes (CheckPythonSyntax.Tests) ... ok
+test_Common_VpdInfoFile (CheckPythonSyntax.Tests) ... ok
+test_Common___init__ (CheckPythonSyntax.Tests) ... ok
+test_Common_caching (CheckPythonSyntax.Tests) ... ok
+test_Ecc_CParser3_CLexer (CheckPythonSyntax.Tests) ...     CC         romstage/lib/crc_byte.o
+    CC         romstage/lib/delay.o
+ok
+test_Ecc_CParser3_CParser (CheckPythonSyntax.Tests) ...     CC         romstage/lib/dimm_info_util.o
+    CC         romstage/lib/ext_stage_cache.o
+    CC         romstage/lib/fmap.o
+    CC         romstage/lib/gcc.o
+    CC            firmware/2lib/2sha1.o
+    CC         romstage/lib/gpio.o
+    CC         romstage/lib/halt.o
+ok
+test_Ecc_CParser3___init__ (CheckPythonSyntax.Tests) ... ok
+test_Ecc_CParser4_CLexer (CheckPythonSyntax.Tests) ...     CC            firmware/2lib/2sha256.o
+ok
+test_Ecc_CParser4_CListener (CheckPythonSyntax.Tests) ... ok
+test_Ecc_CParser4_CParser (CheckPythonSyntax.Tests) ...     CC         romstage/lib/hexdump.o
+    CC            firmware/2lib/2sha512.o
+    CC         romstage/lib/identity.o
+    CC            firmware/2lib/2sha_utility.o
+    CC         romstage/lib/imd.o
+ok
+test_Ecc_CParser4___init__ (CheckPythonSyntax.Tests) ... ok
+test_Ecc_Check (CheckPythonSyntax.Tests) ...     CC         romstage/lib/imd_cbmem.o
+    CC         romstage/lib/libgcc.o
+ok
+test_Ecc_CodeFragment (CheckPythonSyntax.Tests) ... ok
+test_Ecc_CodeFragmentCollector (CheckPythonSyntax.Tests) ... ok
+test_Ecc_Configuration (CheckPythonSyntax.Tests) ... ok
+test_Ecc_Database (CheckPythonSyntax.Tests) ... ok
+test_Ecc_EccGlobalData (CheckPythonSyntax.Tests) ... ok
+test_Ecc_EccMain (CheckPythonSyntax.Tests) ... ok
+test_Ecc_EccToolError (CheckPythonSyntax.Tests) ... ok
+test_Ecc_Exception (CheckPythonSyntax.Tests) ... ok
+test_Ecc_FileProfile (CheckPythonSyntax.Tests) ... ok
+test_Ecc_MetaDataParser (CheckPythonSyntax.Tests) ...     CC         romstage/lib/lzma.o
+ok
+test_Ecc_MetaFileWorkspace_MetaDataTable (CheckPythonSyntax.Tests) ... ok
+test_Ecc_MetaFileWorkspace_MetaFileParser (CheckPythonSyntax.Tests) ...     CC         romstage/lib/lzmadecode.o
+ok
+test_Ecc_MetaFileWorkspace_MetaFileTable (CheckPythonSyntax.Tests) ...     CC            firmware/2lib/2struct.o
+ok
+test_Ecc_MetaFileWorkspace___init__ (CheckPythonSyntax.Tests) ... ok
+test_Ecc_ParserWarning (CheckPythonSyntax.Tests) ... ok
+test_Ecc_Xml_XmlRoutines (CheckPythonSyntax.Tests) ... ok
+test_Ecc_Xml___init__ (CheckPythonSyntax.Tests) ... ok
+test_Ecc___init__ (CheckPythonSyntax.Tests) ... ok
+test_Ecc_c (CheckPythonSyntax.Tests) ...     CC            firmware/2lib/2stub.o
+    CC         romstage/lib/memchr.o
+    CC            firmware/2lib/2stub_hwcrypto.o
+ok
+test_Eot_CParser3_CLexer (CheckPythonSyntax.Tests) ... ok
+test_Eot_CParser3_CParser (CheckPythonSyntax.Tests) ...     CC         romstage/lib/memcmp.o
+    CC            firmware/lib/cgptlib/cgptlib_internal.o
+    CC         romstage/lib/memrange.o
+    CC            firmware/lib/cgptlib/crc32.o
+    CC         romstage/lib/prog_loaders.o
+    CC            firmware/lib/gpt_misc.o
+    CC            firmware/stub/tpm_lite_stub.o
+ok
+test_Eot_CParser3___init__ (CheckPythonSyntax.Tests) ...     CC         romstage/lib/prog_ops.o
+ok
+test_Eot_CParser4_CLexer (CheckPythonSyntax.Tests) ... ok
+test_Eot_CParser4_CListener (CheckPythonSyntax.Tests) ... ok
+test_Eot_CParser4_CParser (CheckPythonSyntax.Tests) ...     CP         romstage/lib/program.ld
+    CC         romstage/lib/ramtest.o
+    CC         romstage/lib/region_file.o
+    CC            firmware/stub/vboot_api_stub_disk.o
+ok
+test_Eot_CParser4___init__ (CheckPythonSyntax.Tests) ...     CC            futility/dump_kernel_config_lib.o
+ok
+test_Eot_CodeFragment (CheckPythonSyntax.Tests) ... ok
+test_Eot_CodeFragmentCollector (CheckPythonSyntax.Tests) ... ok
+test_Eot_Database (CheckPythonSyntax.Tests) ... ok
+test_Eot_EotGlobalData (CheckPythonSyntax.Tests) ... ok
+test_Eot_EotMain (CheckPythonSyntax.Tests) ...     CC            host/arch/x86/lib/crossystem_arch.o
+ok
+test_Eot_EotToolError (CheckPythonSyntax.Tests) ... ok
+test_Eot_FileProfile (CheckPythonSyntax.Tests) ... ok
+test_Eot_Identification (CheckPythonSyntax.Tests) ... ok
+test_Eot_InfParserLite (CheckPythonSyntax.Tests) ... ok
+test_Eot_Parser (CheckPythonSyntax.Tests) ... ok
+test_Eot_ParserWarning (CheckPythonSyntax.Tests) ... ok
+test_Eot_Report (CheckPythonSyntax.Tests) ... ok
+test_Eot___init__ (CheckPythonSyntax.Tests) ... ok
+test_Eot_c (CheckPythonSyntax.Tests) ...     CC         romstage/lib/reset.o
+    CC            host/lib/chromeos_config.o
+    CC         romstage/lib/rmodule.o
+ok
+test_FMMT_FMMT (CheckPythonSyntax.Tests) ... ok
+test_FMMT___init__ (CheckPythonSyntax.Tests) ... ok
+test_FMMT_core_BinaryFactoryProduct (CheckPythonSyntax.Tests) ... ok
+test_FMMT_core_BiosTree (CheckPythonSyntax.Tests) ... ok
+test_FMMT_core_BiosTreeNode (CheckPythonSyntax.Tests) ... ok
+test_FMMT_core_FMMTOperation (CheckPythonSyntax.Tests) ... ok
+test_FMMT_core_FMMTParser (CheckPythonSyntax.Tests) ... ok
+test_FMMT_core_FvHandler (CheckPythonSyntax.Tests) ... ok
+test_FMMT_core_GuidTools (CheckPythonSyntax.Tests) ... ok
+    CC         romstage/lib/romstage_handoff.o
+test_FMMT_utils_FmmtLogger (CheckPythonSyntax.Tests) ... ok
+test_FMMT_utils_FvLayoutPrint (CheckPythonSyntax.Tests) ... ok
+test_FirmwareStorageFormat_Common (CheckPythonSyntax.Tests) ... ok
+test_FirmwareStorageFormat_FfsFileHeader (CheckPythonSyntax.Tests) ... ok
+test_FirmwareStorageFormat_FvHeader (CheckPythonSyntax.Tests) ... ok
+test_FirmwareStorageFormat_SectionHeader (CheckPythonSyntax.Tests) ... ok
+test_FirmwareStorageFormat_UPLHeader (CheckPythonSyntax.Tests) ...     CC            host/lib/crossystem.o
+ok
+test_FirmwareStorageFormat___init__ (CheckPythonSyntax.Tests) ... ok
+test_GenFds_AprioriSection (CheckPythonSyntax.Tests) ... ok
+test_GenFds_Capsule (CheckPythonSyntax.Tests) ... ok
+test_GenFds_CapsuleData (CheckPythonSyntax.Tests) ... ok
+test_GenFds_CompressSection (CheckPythonSyntax.Tests) ... ok
+test_GenFds_DataSection (CheckPythonSyntax.Tests) ... ok
+test_GenFds_DepexSection (CheckPythonSyntax.Tests) ... ok
+test_GenFds_EfiSection (CheckPythonSyntax.Tests) ... ok
+test_GenFds_Fd (CheckPythonSyntax.Tests) ... ok
+test_GenFds_FdfParser (CheckPythonSyntax.Tests) ...     CC         romstage/lib/rtc.o
+    CC         romstage/lib/selfboot.o
+    CC            host/lib/crypto.o
+ok
+test_GenFds_Ffs (CheckPythonSyntax.Tests) ... ok
+test_GenFds_FfsFileStatement (CheckPythonSyntax.Tests) ... ok
+test_GenFds_FfsInfStatement (CheckPythonSyntax.Tests) ...     CC         romstage/lib/spd_bin.o
+ok
+test_GenFds_Fv (CheckPythonSyntax.Tests) ... ok
+test_GenFds_FvImageSection (CheckPythonSyntax.Tests) ... ok
+test_GenFds_GenFds (CheckPythonSyntax.Tests) ...     CC            host/lib/extract_vmlinuz.o
+ok
+test_GenFds_GenFdsGlobalVariable (CheckPythonSyntax.Tests) ... ok
+test_GenFds_GuidSection (CheckPythonSyntax.Tests) ... ok
+test_GenFds_OptRomFileStatement (CheckPythonSyntax.Tests) ...     CC         romstage/lib/stack.o
+ok
+test_GenFds_OptRomInfStatement (CheckPythonSyntax.Tests) ... ok
+test_GenFds_OptionRom (CheckPythonSyntax.Tests) ... ok
+test_GenFds_Region (CheckPythonSyntax.Tests) ... ok
+test_GenFds_Rule (CheckPythonSyntax.Tests) ... ok
+test_GenFds_RuleComplexFile (CheckPythonSyntax.Tests) ... ok
+test_GenFds_RuleSimpleFile (CheckPythonSyntax.Tests) ... ok
+test_GenFds_Section (CheckPythonSyntax.Tests) ... ok
+test_GenFds_SubTypeGuidSection (CheckPythonSyntax.Tests) ...     CC            host/lib/subprocess.o
+ok
+test_GenFds_UiSection (CheckPythonSyntax.Tests) ... ok
+test_GenFds_VerSection (CheckPythonSyntax.Tests) ... ok
+test_GenFds___init__ (CheckPythonSyntax.Tests) ... ok
+test_GenPatchPcdTable_GenPatchPcdTable (CheckPythonSyntax.Tests) ...     CC         romstage/lib/string.o
+ok
+test_GenPatchPcdTable___init__ (CheckPythonSyntax.Tests) ... ok
+test_PatchPcdValue_PatchPcdValue (CheckPythonSyntax.Tests) ... ok
+test_PatchPcdValue___init__ (CheckPythonSyntax.Tests) ... ok
+test_Pkcs7Sign_Pkcs7Sign (CheckPythonSyntax.Tests) ... ok
+test_Rsa2048Sha256Sign_Rsa2048Sha256GenerateKeys (CheckPythonSyntax.Tests) ... ok
+test_Rsa2048Sha256Sign_Rsa2048Sha256Sign (CheckPythonSyntax.Tests) ... ok
+test_Split_Split (CheckPythonSyntax.Tests) ... ok
+test_Split___init__ (CheckPythonSyntax.Tests) ... ok
+test_Table_Table (CheckPythonSyntax.Tests) ... ok
+test_Table_TableDataModel (CheckPythonSyntax.Tests) ... ok
+test_Table_TableDec (CheckPythonSyntax.Tests) ... ok
+test_Table_TableDsc (CheckPythonSyntax.Tests) ... ok
+test_Table_TableEotReport (CheckPythonSyntax.Tests) ... ok
+test_Table_TableFdf (CheckPythonSyntax.Tests) ... ok
+test_Table_TableFile (CheckPythonSyntax.Tests) ... ok
+test_Table_TableFunction (CheckPythonSyntax.Tests) ... ok
+test_Table_TableIdentifier (CheckPythonSyntax.Tests) ... ok
+test_Table_TableInf (CheckPythonSyntax.Tests) ...     CC         romstage/lib/timestamp.o
+    CC         romstage/lib/ux_locales.o
+ok
+test_Table_TablePcd (CheckPythonSyntax.Tests) ... ok
+test_Table_TableQuery (CheckPythonSyntax.Tests) ... ok
+test_Table_TableReport (CheckPythonSyntax.Tests) ... ok
+test_Table___init__ (CheckPythonSyntax.Tests) ... ok
+test_TargetTool_TargetTool (CheckPythonSyntax.Tests) ... ok
+test_TargetTool___init__ (CheckPythonSyntax.Tests) ... ok
+test_Trim_Trim (CheckPythonSyntax.Tests) ...     CC            host/lib/cbfstool.o
+ok
+test_UPT_BuildVersion (CheckPythonSyntax.Tests) ... ok
+test_UPT_Core_DependencyRules (CheckPythonSyntax.Tests) ... ok
+test_UPT_Core_DistributionPackageClass (CheckPythonSyntax.Tests) ... ok
+test_UPT_Core_FileHook (CheckPythonSyntax.Tests) ... ok
+test_UPT_Core_IpiDb (CheckPythonSyntax.Tests) ... ok
+test_UPT_Core_PackageFile (CheckPythonSyntax.Tests) ... ok
+test_UPT_Core___init__ (CheckPythonSyntax.Tests) ... ok
+test_UPT_GenMetaFile_GenDecFile (CheckPythonSyntax.Tests) ... ok
+test_UPT_GenMetaFile_GenInfFile (CheckPythonSyntax.Tests) ... ok
+test_UPT_GenMetaFile_GenMetaFileMisc (CheckPythonSyntax.Tests) ... ok
+test_UPT_GenMetaFile_GenXmlFile (CheckPythonSyntax.Tests) ... ok
+test_UPT_GenMetaFile___init__ (CheckPythonSyntax.Tests) ... ok
+test_UPT_InstallPkg (CheckPythonSyntax.Tests) ... ok
+test_UPT_InventoryWs (CheckPythonSyntax.Tests) ... ok
+test_UPT_Library_CommentGenerating (CheckPythonSyntax.Tests) ... ok
+test_UPT_Library_CommentParsing (CheckPythonSyntax.Tests) ... ok
+test_UPT_Library_DataType (CheckPythonSyntax.Tests) ... ok
+test_UPT_Library_ExpressionValidate (CheckPythonSyntax.Tests) ...     CC         romstage/lib/version.o
+ok
+test_UPT_Library_GlobalData (CheckPythonSyntax.Tests) ... ok
+test_UPT_Library_Misc (CheckPythonSyntax.Tests) ... ok
+test_UPT_Library_ParserValidate (CheckPythonSyntax.Tests) ... ok
+test_UPT_Library_Parsing (CheckPythonSyntax.Tests) ...     CC            host/lib/fmap.o
+ok
+test_UPT_Library_StringUtils (CheckPythonSyntax.Tests) ...     CC         romstage/lib/vga_gfx.o
+ok
+test_UPT_Library_UniClassObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Library_Xml_XmlRoutines (CheckPythonSyntax.Tests) ... ok
+test_UPT_Library_Xml___init__ (CheckPythonSyntax.Tests) ... ok
+test_UPT_Library___init__ (CheckPythonSyntax.Tests) ... ok
+test_UPT_Logger_Log (CheckPythonSyntax.Tests) ... ok
+test_UPT_Logger_StringTable (CheckPythonSyntax.Tests) ...     CC         romstage/lib/xxhash.o
+ok
+test_UPT_Logger_ToolError (CheckPythonSyntax.Tests) ... ok
+test_UPT_Logger___init__ (CheckPythonSyntax.Tests) ... ok
+test_UPT_MkPkg (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_POM_CommonObject (CheckPythonSyntax.Tests) ...     CC         romstage/mainboard/lenovo/yoga710/gpio.o
+ok
+test_UPT_Object_POM_ModuleObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_POM_PackageObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_POM___init__ (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_Parser_DecObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_Parser_InfBinaryObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_Parser_InfBuildOptionObject (CheckPythonSyntax.Tests) ...     CC            host/lib/host_misc.o
+ok
+test_UPT_Object_Parser_InfCommonObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_Parser_InfDefineCommonObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_Parser_InfDefineObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_Parser_InfDepexObject (CheckPythonSyntax.Tests) ...     CC            host/lib21/host_misc.o
+ok
+test_UPT_Object_Parser_InfGuidObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_Parser_InfHeaderObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_Parser_InfLibraryClassesObject (CheckPythonSyntax.Tests) ...     CC         romstage/mainboard/lenovo/yoga710/romstage.o
+ok
+test_UPT_Object_Parser_InfMisc (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_Parser_InfPackagesObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_Parser_InfPcdObject (CheckPythonSyntax.Tests) ...     CC            firmware/lib/tpm_lite/tlcl.o
+ok
+test_UPT_Object_Parser_InfPpiObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_Parser_InfProtocolObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_Parser_InfSoucesObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_Parser_InfUserExtensionObject (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object_Parser___init__ (CheckPythonSyntax.Tests) ... ok
+test_UPT_Object___init__ (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_DecParser (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_DecParserMisc (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_InfAsBuiltProcess (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_InfBinarySectionParser (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_InfBuildOptionSectionParser (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_InfDefineSectionParser (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_InfDepexSectionParser (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_InfGuidPpiProtocolSectionParser (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_InfLibrarySectionParser (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_InfPackageSectionParser (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_InfParser (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_InfParserMisc (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_InfPcdSectionParser (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_InfSectionParser (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser_InfSourceSectionParser (CheckPythonSyntax.Tests) ... ok
+test_UPT_Parser___init__ (CheckPythonSyntax.Tests) ... ok
+test_UPT_PomAdapter_DecPomAlignment (CheckPythonSyntax.Tests) ...     CC         romstage/security/memory/memory.o
+ok
+    CC         romstage/soc/intel/common/block/chip/chip.o
+test_UPT_PomAdapter_InfPomAlignment (CheckPythonSyntax.Tests) ...     CC         romstage/soc/intel/common/block/cpu/cpulib.o
+ok
+test_UPT_PomAdapter_InfPomAlignmentMisc (CheckPythonSyntax.Tests) ... ok
+test_UPT_PomAdapter___init__ (CheckPythonSyntax.Tests) ... ok
+test_UPT_ReplacePkg (CheckPythonSyntax.Tests) ... ok
+test_UPT_RmPkg (CheckPythonSyntax.Tests) ...     CC         romstage/soc/intel/common/block/cse/cse.o
+ok
+test_UPT_TestInstall (CheckPythonSyntax.Tests) ... ok
+test_UPT_UPT (CheckPythonSyntax.Tests) ...     CC         romstage/soc/intel/common/block/fast_spi/fast_spi.o
+ok
+test_UPT_UnitTest_CommentGeneratingUnitTest (CheckPythonSyntax.Tests) ... ok
+test_UPT_UnitTest_CommentParsingUnitTest (CheckPythonSyntax.Tests) ... ok
+test_UPT_UnitTest_DecParserTest (CheckPythonSyntax.Tests) ... ok
+test_UPT_UnitTest_DecParserUnitTest (CheckPythonSyntax.Tests) ... ok
+test_UPT_UnitTest_InfBinarySectionTest (CheckPythonSyntax.Tests) ... ok
+test_UPT_Xml_CommonXml (CheckPythonSyntax.Tests) ... ok
+test_UPT_Xml_GuidProtocolPpiXml (CheckPythonSyntax.Tests) ... ok
+test_UPT_Xml_IniToXml (CheckPythonSyntax.Tests) ... ok
+test_UPT_Xml_ModuleSurfaceAreaXml (CheckPythonSyntax.Tests) ... ok
+test_UPT_Xml_PackageSurfaceAreaXml (CheckPythonSyntax.Tests) ... ok
+test_UPT_Xml_PcdXml (CheckPythonSyntax.Tests) ... ok
+test_UPT_Xml_XmlParser (CheckPythonSyntax.Tests) ...     CC         romstage/soc/intel/common/block/fast_spi/fast_spi_flash.o
+ok
+test_UPT_Xml_XmlParserMisc (CheckPythonSyntax.Tests) ... ok
+test_UPT_Xml___init__ (CheckPythonSyntax.Tests) ... ok
+test_Workspace_BuildClassObject (CheckPythonSyntax.Tests) ... ok
+test_Workspace_DecBuildData (CheckPythonSyntax.Tests) ... ok
+test_Workspace_DscBuildData (CheckPythonSyntax.Tests) ...     CC         romstage/soc/intel/common/block/gpio/gpio.o
+ok
+test_Workspace_InfBuildData (CheckPythonSyntax.Tests) ... ok
+test_Workspace_MetaDataTable (CheckPythonSyntax.Tests) ... ok
+test_Workspace_MetaFileCommentParser (CheckPythonSyntax.Tests) ... ok
+test_Workspace_MetaFileParser (CheckPythonSyntax.Tests) ...     CC         romstage/soc/intel/common/block/gpmr/gpmr.o
+ok
+test_Workspace_MetaFileTable (CheckPythonSyntax.Tests) ... ok
+test_Workspace_WorkspaceCommon (CheckPythonSyntax.Tests) ... ok
+test_Workspace_WorkspaceDatabase (CheckPythonSyntax.Tests) ... ok
+test_Workspace___init__ (CheckPythonSyntax.Tests) ... ok
+test_build_BuildReport (CheckPythonSyntax.Tests) ...     CC         romstage/soc/intel/common/block/graphics/early_graphics.o
+    CC         romstage/soc/intel/common/block/gspi/gspi.o
+ok
+test_build___init__ (CheckPythonSyntax.Tests) ... ok
+test_build_build (CheckPythonSyntax.Tests) ... ok
+test_build_buildoptions (CheckPythonSyntax.Tests) ... ok
+test_sitecustomize (CheckPythonSyntax.Tests) ... ok
+test_tests_Split_test_split (CheckPythonSyntax.Tests) ... ok
+test32bitUnicodeCharInUtf8Comment (CheckUnicodeSourceFiles.Tests) ... ok
+test32bitUnicodeCharInUtf8File (CheckUnicodeSourceFiles.Tests) ... ok
+testSupplementaryPlaneUnicodeCharInUtf16File (CheckUnicodeSourceFiles.Tests) ... ok
+testSurrogatePairUnicodeCharInUtf16File (CheckUnicodeSourceFiles.Tests) ... ok
+testSurrogatePairUnicodeCharInUtf8File (CheckUnicodeSourceFiles.Tests) ... ok
+testSurrogatePairUnicodeCharInUtf8FileWithBom (CheckUnicodeSourceFiles.Tests) ... ok
+testUtf16InUniFile (CheckUnicodeSourceFiles.Tests) ... ok
+testValidUtf8File (CheckUnicodeSourceFiles.Tests) ... ok
+testValidUtf8FileWithBom (CheckUnicodeSourceFiles.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 303 tests in 2.990s
+
+OK
+make[3]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools/Tests'
+make[2]: Leaving directory '/home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools'
+    CC         romstage/soc/intel/common/block/i2c/i2c.o
+    CC         romstage/soc/intel/common/block/itss/itss.o
+Loading previous configuration from /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/Conf/BuildEnv.sh
+    RM            libvboot_host.so
+    LD            libvboot_host.so
+WORKSPACE: /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace
+EDK_TOOLS_PATH: /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools
+CONF_PATH: /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/Conf
+EDK2: Building...     CC         romstage/soc/intel/common/block/lpc/lpc_lib.o
+    RM            libvboot_host.a
+    AR            libvboot_host.a
+    CC         romstage/soc/intel/common/block/lpss/lpss.o
+    CC         romstage/soc/intel/common/block/p2sb/p2sb.o
+    CC         romstage/soc/intel/common/block/p2sb/p2sblib.o
+    CC         romstage/soc/intel/common/block/pcie/pcie_helpers.o
+    CC         romstage/soc/intel/common/block/pcr/pcr.o
+    CC         romstage/soc/intel/common/block/pmc/pmclib.o
+    CC         romstage/soc/intel/common/block/power_limit/power_limit.o
+    CC         romstage/soc/intel/common/block/rtc/rtc.o
+    CC         romstage/soc/intel/common/block/smbus/smbus_early.o
+Build environment: Linux-5.10.0-36-amd64-x86_64-with-glibc2.31
+Build start time: 16:59:34, Dec.08 2025
+
+WORKSPACE        = /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace
+PACKAGES_PATH    = /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox
+EDK_TOOLS_PATH   = /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/BaseTools
+CONF_PATH        = /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/Conf
+PYTHON_COMMAND   = python3
+    CC         romstage/soc/intel/common/block/smbus/smbuslib.o
+    CC         romstage/soc/intel/common/block/smbus/spd_access.o
+    CC         romstage/soc/intel/common/block/smbus/tco.o
+    CC         romstage/soc/intel/common/block/smm/smm.o
+    CC         romstage/soc/intel/common/block/spi/spi.o
+    CC         romstage/soc/intel/common/block/systemagent/memmap.o
+    CC         romstage/soc/intel/common/block/systemagent/systemagent_early.o
+    CC         romstage/soc/intel/common/block/thermal/thermal_common.o
+    CC         romstage/soc/intel/common/block/thermal/thermal_pci.o
+    CC         romstage/soc/intel/common/block/timer/timer.o
+    CC         romstage/soc/intel/common/block/uart/uart.o
+    CC         romstage/soc/intel/common/fsp_reset.o
+    CC         romstage/soc/intel/common/mma.o
+    CC         romstage/soc/intel/common/reset.o
+    CC         romstage/soc/intel/common/smbios.o
+    CC         romstage/soc/intel/skylake/gpio.o
+    CC         romstage/soc/intel/skylake/gspi.o
+    CC         romstage/soc/intel/skylake/i2c.o
+    CC         romstage/soc/intel/skylake/me.o
+    CC         romstage/soc/intel/skylake/pcie_rp.o
+    CC         romstage/soc/intel/skylake/pmutil.o
+    CC         romstage/soc/intel/skylake/reset.o
+    CC         romstage/soc/intel/skylake/romstage/fsp_params.o
+    CC         romstage/soc/intel/skylake/romstage/romstage.o
+    CC         romstage/soc/intel/skylake/romstage/systemagent.o
+    CC         romstage/soc/intel/skylake/spi.o
+    CC         romstage/soc/intel/skylake/uart.o
+    CC         romstage/southbridge/intel/common/smbus.o
+    CC         romstage/mainboard/lenovo/yoga710/static.o
+    CC         romstage/acpi/acpi_pm.o
+    CC         ramstage/superio/common/conf_mode.o
+    CC         ramstage/southbridge/intel/common/smbus.o
+    CC         ramstage/southbridge/intel/common/smbus_ops.o
+    CC         ramstage/soc/intel/skylake/nhlt/da7219.o
+    CC         ramstage/soc/intel/skylake/nhlt/dmic.o
+    CC         ramstage/soc/intel/skylake/nhlt/max98357.o
+    CC         ramstage/soc/intel/skylake/nhlt/max98373.o
+    CC         ramstage/soc/intel/skylake/nhlt/max98927.o
+    CC         ramstage/soc/intel/skylake/nhlt/nau88l25.o
+    CC         ramstage/soc/intel/skylake/nhlt/rt5514.o
+    CC         ramstage/soc/intel/skylake/nhlt/rt5663.o
+    CC         ramstage/soc/intel/skylake/nhlt/ssm4567.o
+    CC         ramstage/soc/intel/skylake/acpi.o
+    CC         ramstage/soc/intel/skylake/chip.o
+    CC         ramstage/soc/intel/skylake/elog.o
+    CC         ramstage/soc/intel/skylake/fadt.o
+    CC         ramstage/soc/intel/skylake/cpu.o
+    CC         ramstage/soc/intel/skylake/finalize.o
+    CC         ramstage/soc/intel/skylake/gpio.o
+    CC         ramstage/soc/intel/skylake/graphics.o
+    CC         ramstage/soc/intel/skylake/gspi.o
+    CC         ramstage/soc/intel/skylake/i2c.o
+    CC         ramstage/soc/intel/skylake/irq.o
+    CC         ramstage/soc/intel/skylake/lockdown.o
+    CC         ramstage/soc/intel/skylake/lpc.o
+    CC         ramstage/soc/intel/skylake/me.o
+    CC         ramstage/soc/intel/skylake/p2sb.o
+    CC         ramstage/soc/intel/skylake/pcie_rp.o
+    CC         ramstage/soc/intel/skylake/pmc.o
+    CC         ramstage/soc/intel/skylake/pmutil.o
+    CC         ramstage/soc/intel/skylake/reset.o
+    CC         ramstage/soc/intel/skylake/sd.o
+    CC         ramstage/soc/intel/skylake/spi.o
+    CC         ramstage/soc/intel/skylake/systemagent.o
+    CC         ramstage/soc/intel/skylake/uart.o
+    CC         ramstage/soc/intel/skylake/vr_config.o
+    CC         ramstage/soc/intel/skylake/xhci.o
+    CC         ramstage/soc/intel/common/pch/lockdown/lockdown.o
+    CC         ramstage/soc/intel/common/block/xhci/elog.o
+    CC         ramstage/soc/intel/common/block/xhci/xhci.o
+    CC         ramstage/soc/intel/common/block/xdci/xdci.o
+    CC         ramstage/soc/intel/common/block/uart/uart.o
+    CC         ramstage/soc/intel/common/block/timer/timer.o
+    CC         ramstage/soc/intel/common/block/thermal/thermal_common.o
+    CC         ramstage/soc/intel/common/block/thermal/thermal_pci.o
+    CC         ramstage/soc/intel/common/block/systemagent/memmap.o
+    CC         ramstage/soc/intel/common/block/systemagent/systemagent.o
+    CC         ramstage/soc/intel/common/block/systemagent/systemagent_early.o
+    CC         ramstage/soc/intel/common/block/spi/spi.o
+    CC         ramstage/soc/intel/common/block/smm/smm.o
+    CC         ramstage/soc/intel/common/block/smbus/smbus.o
+    CC         ramstage/soc/intel/common/block/smbus/tco.o
+    CC         ramstage/soc/intel/common/block/scs/mmc.o
+    CC         ramstage/soc/intel/common/block/scs/sd.o
+    CC         ramstage/soc/intel/common/block/sata/sata.o
+    CC         ramstage/soc/intel/common/block/rtc/rtc.o
+    CC         ramstage/soc/intel/common/block/power_limit/power_limit.o
+    CC         ramstage/soc/intel/common/block/pmc/pmc.o
+    CC         ramstage/soc/intel/common/block/pmc/pmclib.o
+    CC         ramstage/soc/intel/common/block/pcr/pcr.o
+    CC         ramstage/soc/intel/common/block/pcie/pcie.o
+    CC         ramstage/soc/intel/common/block/pcie/pcie_helpers.o
+    CC         ramstage/soc/intel/common/block/pcie/pcie_rp.o
+    CC         ramstage/soc/intel/common/block/p2sb/p2sb.o
+    CC         ramstage/soc/intel/common/block/p2sb/p2sblib.o
+    CC         ramstage/soc/intel/common/block/lpss/lpss.o
+    CC         ramstage/soc/intel/common/block/lpc/lpc.o
+    CC         ramstage/soc/intel/common/block/lpc/lpc_lib.o
+    CC         ramstage/soc/intel/common/block/itss/itss.o
+    CC         ramstage/soc/intel/common/block/i2c/i2c.o
+    CC         ramstage/soc/intel/common/block/hda/hda.o
+    CC         ramstage/soc/intel/common/block/gspi/gspi.o
+    CC         ramstage/soc/intel/common/block/graphics/graphics.o
+    CC         ramstage/soc/intel/common/block/gpmr/gpmr.o
+    CC         ramstage/soc/intel/common/block/gpio/gpio.o
+    CC         ramstage/soc/intel/common/block/gpio/gpio_dev.o
+    CC         ramstage/soc/intel/common/block/fast_spi/fast_spi.o
+    CC         ramstage/soc/intel/common/block/fast_spi/fast_spi_flash.o
+    CC         ramstage/soc/intel/common/block/dsp/dsp.o
+    CC         ramstage/soc/intel/common/block/cse/cse.o
+    CC         ramstage/soc/intel/common/block/cse/disable_heci.o
+    CC         ramstage/soc/intel/common/block/cpu/cpulib.o
+    CC         ramstage/soc/intel/common/block/cpu/mp_init.o
+    CC         ramstage/soc/intel/common/block/cpu/pm_timer_emulation.o
+    CC         ramstage/soc/intel/common/block/cpu/smmrelocate.o
+    CC         ramstage/soc/intel/common/block/chip/chip.o
+    CC         ramstage/soc/intel/common/block/acpi/acpi.o
+    CC         ramstage/soc/intel/common/block/acpi/acpi_wake_source.o
+    CC         ramstage/soc/intel/common/block/acpi/gpio.o
+    CC         ramstage/soc/intel/common/block/acpi/lpit.o
+    CC         ramstage/soc/intel/common/block/acpi/pep.o
+    CC         ramstage/soc/intel/common/fsp_reset.o
+    CC         ramstage/soc/intel/common/hda_verb.o
+    CC         ramstage/soc/intel/common/mma.o
+    CC         ramstage/soc/intel/common/nhlt.o
+    CC         ramstage/soc/intel/common/reset.o
+    CC         ramstage/soc/intel/common/vbt.o
+    CC         ramstage/security/memory/memory.o
+    CC         ramstage/security/memory/memory_clear.o
+    CC         ramstage/mainboard/lenovo/yoga710/static.o
+    GENERATE   libhwbase/common/hw-config.ads
+    GENERATE   libgfxinit/common/hw-gfx-gma-config.ads
+    CC         ramstage/mainboard/lenovo/yoga710/gpio.o
+    CC         ramstage/mainboard/lenovo/yoga710/hda_verb.o
+    CC         ramstage/mainboard/lenovo/yoga710/ramstage.o
+    CC         ramstage/lib/b64_decode.o
+    CC         ramstage/lib/boot_device.o
+    CC         ramstage/lib/bootmem.o
+    CC         ramstage/lib/bootmode.o
+    GCC        ramstage/lib/cb.o
+    CC         ramstage/lib/cbfs.o
+    CC         ramstage/lib/cbmem_common.o
+    CC         ramstage/lib/cbmem_console.o
+    CC         ramstage/lib/coreboot_table.o
+    CC         ramstage/lib/crc_byte.o
+    CC         ramstage/lib/delay.o
+    CC         ramstage/lib/dimm_info_util.o
+    CC         ramstage/lib/dp_aux.o
+    CC         ramstage/lib/edid.o
+    CC         ramstage/lib/edid_fill_fb.o
+    CC         ramstage/lib/ext_stage_cache.o
+    CC         ramstage/lib/fallback_boot.o
+    CC         ramstage/lib/fmap.o
+    CC         ramstage/lib/gcc.o
+    CC         ramstage/lib/gpio.o
+    CC         ramstage/lib/halt.o
+    CC         ramstage/lib/hardwaremain.o
+    CC         ramstage/lib/hexdump.o
+    CC         ramstage/lib/hexstrtobin.o
+    GCC        ramstage/lib/hw-time-timer.o
+    CC         ramstage/lib/identity.o
+    CC         ramstage/lib/imd.o
+    CC         ramstage/lib/imd_cbmem.o
+    CC         ramstage/lib/lzma.o
+    CC         ramstage/lib/lzmadecode.o
+    CC         ramstage/lib/malloc.o
+    CC         ramstage/lib/memchr.o
+    CC         ramstage/lib/memcmp.o
+    CC         ramstage/lib/memrange.o
+    CC         ramstage/lib/nhlt.o
+    CC         ramstage/lib/prog_loaders.o
+    CC         ramstage/lib/prog_ops.o
+    CC         ramstage/lib/region_file.o
+    CC         ramstage/lib/reset.o
+    CC         ramstage/lib/rmodule.o
+    CC         ramstage/lib/romstage_handoff.o
+    CC         ramstage/lib/rtc.o
+    CC         ramstage/lib/selfboot.o
+    CC         ramstage/lib/smbios.o
+    CC         ramstage/lib/smbios_defaults.o
+    CC         ramstage/lib/stack.o
+    CC         ramstage/lib/string.o
+    CC         ramstage/lib/timestamp.o
+    CC         ramstage/lib/uuid.o
+    CC         ramstage/lib/version.o
+    CC         ramstage/lib/wrdd.o
+    CC         ramstage/lib/xxhash.o
+    CC         ramstage/ec/intel/board_id.o
+    CC         ramstage/ec/acpi/ec.o
+    CC         ramstage/drivers/wifi/generic/acpi.o
+    CC         ramstage/drivers/wifi/generic/generic.o
+    CC         ramstage/drivers/wifi/generic/smbios.o
+    CC         ramstage/drivers/usb/acpi/intel_bluetooth.o
+    CC         ramstage/drivers/usb/acpi/usb_acpi.o
+    CC         ramstage/drivers/spi/bitbang.o
+    CC         ramstage/drivers/spi/boot_device_rw_nommap.o
+    CC         ramstage/drivers/spi/flashconsole.o
+    CC         ramstage/drivers/spi/spi-generic.o
+    CC         ramstage/drivers/spi/spi_flash.o
+    CC         ramstage/drivers/pc80/rtc/mc146818rtc.o
+    CC         ramstage/drivers/pc80/rtc/mc146818rtc_boot.o
+    CC         ramstage/drivers/pc80/pc/i8254.o
+    CC         ramstage/drivers/pc80/pc/i8259.o
+    CC         ramstage/drivers/pc80/pc/isa-dma.o
+    CC         ramstage/drivers/pc80/pc/keyboard.o
+    CC         ramstage/drivers/mrc_cache/mrc_cache.o
+    CC         ramstage/drivers/mipi/panel.o
+    GCC        ramstage/drivers/intel/gma/hires_fb/gma-gfx_init.o
+    CC         ramstage/drivers/intel/gma/acpi.o
+    GCC        ramstage/drivers/intel/gma/gma.o
+    CC         ramstage/drivers/intel/gma/opregion.o
+    CC         ramstage/drivers/intel/fsp2_0/debug.o
+    CC         ramstage/drivers/intel/fsp2_0/fsp_mpinit.o
+    CC         ramstage/drivers/intel/fsp2_0/hand_off_block.o
+    CC         ramstage/drivers/intel/fsp2_0/header_display.o
+    CC         ramstage/drivers/intel/fsp2_0/hob_display.o
+    CC         ramstage/drivers/intel/fsp2_0/hob_verify.o
+    CC         ramstage/drivers/intel/fsp2_0/mma_core.o
+
+Processing meta-data .    CC         ramstage/drivers/intel/fsp2_0/notify.o
+    CC         ramstage/drivers/intel/fsp2_0/silicon_init.o
+    CC         ramstage/drivers/intel/fsp2_0/upd_display.o
+    CC         ramstage/drivers/intel/fsp2_0/util.o
+    CC         ramstage/drivers/i2c/hid/hid.o
+    CC         ramstage/drivers/i2c/generic/generic.o
+    CC         ramstage/drivers/i2c/designware/dw_i2c.o
+    CC         ramstage/drivers/broadcom/bcm57xx_aspm_disable.o
+    CC         ramstage/device/dram/ddr3.o
+    CC         ramstage/device/dram/ddr4.o
+    CC         ramstage/device/dram/ddr_common.o
+    CC         ramstage/device/dram/spd.o
+    CC         ramstage/device/azalia_device.o
+    CC         ramstage/device/cardbus_device.o
+    CC         ramstage/device/cpu_device.o
+    CC         ramstage/device/device.o
+    CC         ramstage/device/device_const.o
+    CC         ramstage/device/device_util.o
+    CC         ramstage/device/gpio.o
+    CC         ramstage/device/i2c.o
+    CC         ramstage/device/i2c_bus.o
+    CC         ramstage/device/mdio.o
+    CC         ramstage/device/mmio.o
+    CC         ramstage/device/pci_class.o
+    CC         ramstage/device/pci_device.o
+    CC         ramstage/device/pci_ops.o
+    CC         ramstage/device/pci_rom.o
+    CC         ramstage/device/pciexp_device.o
+    CC         ramstage/device/pcix_device.o
+    CC         ramstage/device/pnp_device.o
+    CC         ramstage/device/resource_allocator_common.o
+    CC         ramstage/device/resource_allocator_v4.o
+    CC         ramstage/device/root_device.o
+    CC         ramstage/device/smbus_ops.o
+    CC         ramstage/cpu/x86/tsc/delay_tsc.o
+    CC         smm/mainboard/lenovo/yoga710/static.o
+    CC         smm/acpi/acpi_pm.o
+    CC         smm/arch/x86/apmc_smi_port.o
+.    CC         smm/arch/x86/memcpy.o
+    CC         smm/arch/x86/memmove_32.o
+    CC         smm/arch/x86/memset.o
+    CC         smm/arch/x86/mmap_boot.o
+    CC         smm/commonlib/bsd/cbfs_mcache.o
+    CC         smm/commonlib/bsd/cbfs_private.o
+    CC         smm/commonlib/bsd/elog.o
+    CC         smm/commonlib/bsd/string.o
+    CC         smm/commonlib/iobuf.o
+    CC         smm/commonlib/mem_pool.o
+    CC         smm/commonlib/region.o
+    CC         smm/console/console.o
+    CC         smm/console/die.o
+    CC         smm/console/init.o
+    CC         smm/console/post.o
+    CC         smm/console/printk.o
+    CC         smm/console/vtxprintf.o
+    CC         smm/cpu/x86/pae/pgtbl.o
+    CC         smm/cpu/x86/smi_trigger.o
+    CC         smm/cpu/x86/smm/save_state.o
+    CC         smm/cpu/x86/smm/smm_module_handler.o
+    CC         smm/cpu/x86/tsc/delay_tsc.o
+    CC         smm/device/device_const.o
+    CC         smm/device/pci_ops.o
+    CC         smm/drivers/pc80/pc/i8254.o
+    CC         smm/drivers/pc80/rtc/mc146818rtc.o
+    CC         smm/drivers/spi/bitbang.o
+    CC         smm/drivers/spi/boot_device_rw_nommap.o
+    CC         smm/drivers/spi/flashconsole.o
+    CC         smm/drivers/spi/spi-generic.o
+    CC         smm/drivers/spi/spi_flash.o
+    CC         smm/ec/acpi/ec.o
+    CC         smm/lib/boot_device.o
+    CC         smm/lib/cbfs.o
+    CC         smm/lib/cbmem_console.o
+    CC         smm/lib/crc_byte.o
+    CC         smm/lib/delay.o
+    CC         smm/lib/fmap.o
+    CC         smm/lib/gcc.o
+    CC         smm/lib/halt.o
+    CC         smm/lib/hexdump.o
+    CC         smm/lib/identity.o
+    CC         smm/lib/memcmp.o
+    CC         smm/lib/reset.o
+    CC         smm/lib/string.o
+    CC         smm/lib/version.o
+    CC         smm/soc/intel/common/block/chip/chip.o
+    CC         smm/soc/intel/common/block/cse/disable_heci.o
+    CC         smm/soc/intel/common/block/fast_spi/fast_spi.o
+    CC         smm/soc/intel/common/block/fast_spi/fast_spi_flash.o
+    CC         smm/soc/intel/common/block/gpio/gpio.o
+    CC         smm/soc/intel/common/block/lpss/lpss.o
+    CC         smm/soc/intel/common/block/p2sb/p2sb.o
+    CC         smm/soc/intel/common/block/p2sb/p2sblib.o
+.    CC         smm/soc/intel/common/block/pcr/pcr.o
+    CC         smm/soc/intel/common/block/pmc/pmclib.o
+    CC         smm/soc/intel/common/block/smbus/tco.o
+    CC         smm/soc/intel/common/block/smm/smihandler.o
+    CC         smm/soc/intel/common/block/smm/smitraphandler.o
+    CC         smm/soc/intel/common/block/spi/spi.o
+    CC         smm/soc/intel/common/block/timer/timer.o
+    CC         smm/soc/intel/common/block/uart/uart.o
+    CC         smm/soc/intel/common/block/xhci/elog.o
+    CC         smm/soc/intel/skylake/elog.o
+    CC         smm/soc/intel/common/block/xhci/xhci.o
+    CC         smm/soc/intel/skylake/gpio.o
+    CC         smm/soc/intel/skylake/p2sb.o
+    CC         smm/soc/intel/skylake/pmutil.o
+    CC         smm/soc/intel/skylake/smihandler.o
+    CC         smm/soc/intel/skylake/uart.o
+    CC         smm/soc/intel/skylake/xhci.o
+    CP         rmodules_x86_32/lib/rmodule.ld
+    HOSTCC     cbfstool/rmodtool (link)
+    CC         smmstub/cpu/x86/smm/smm_stub.o
+    CC         ramstage/cpu/x86/smm/smm_module_loader.o
+    CC         ramstage/cpu/x86/smm/tseg_region.o
+    CC         ramstage/cpu/x86/pae/pgtbl.o
+    CC         ramstage/cpu/x86/name/name.o
+    CC         ramstage/cpu/x86/mtrr/debug.o
+    CC         ramstage/cpu/x86/mtrr/mtrr.o
+    CC         ramstage/cpu/x86/mtrr/mtrrlib.o
+    CC         ramstage/cpu/x86/lapic/boot_cpu.o
+    CC         ramstage/cpu/x86/lapic/lapic.o
+    CC         ramstage/cpu/x86/cache/cache.o
+    CC         rmodules_x86_32/cpu/x86/sipi_vector.o
+    CC         ramstage/cpu/x86/backup_default_smm.o
+    CC         ramstage/cpu/x86/smi_trigger.o
+    CC         ramstage/cpu/x86/topology.o
+    CC         ramstage/cpu/intel/turbo/turbo.o
+    CC         ramstage/cpu/intel/smm/smm_reloc.o
+    CC         ramstage/cpu/intel/microcode/microcode.o
+    CC         ramstage/cpu/intel/common/common_init.o
+    CC         ramstage/cpu/intel/common/hyperthreading.o
+    CC         ramstage/console/console.o
+    CC         ramstage/console/die.o
+    GCC        ramstage/console/hw-debug_sink.o
+    CC         ramstage/console/init.o
+    CC         ramstage/console/post.o
+    CC         ramstage/console/printk.o
+    CC         ramstage/console/vsprintf.o
+    CC         ramstage/console/vtxprintf.o
+    CC         ramstage/commonlib/bsd/cbfs_mcache.o
+    CC         ramstage/commonlib/bsd/cbfs_private.o
+    CC         ramstage/commonlib/bsd/elog.o
+    CC         ramstage/commonlib/bsd/gcd.o
+    CC         ramstage/commonlib/bsd/ipchksum.o
+    CC         ramstage/commonlib/bsd/lz4_wrapper.o
+    CC         ramstage/commonlib/bsd/string.o
+.    CC         ramstage/commonlib/fsp_relocate.o
+    CC         ramstage/commonlib/iobuf.o
+    CC         ramstage/commonlib/list.o
+    CC         ramstage/commonlib/mem_pool.o
+    CC         ramstage/commonlib/rational.o
+    CC         ramstage/commonlib/region.o
+    CC         ramstage/commonlib/sort.o
+    CC         ramstage/arch/x86/acpi.o
+    CC         ramstage/arch/x86/acpi_s3.o
+    CC         ramstage/arch/x86/apmc_smi_port.o
+    CC         ramstage/arch/x86/boot.o
+    CC         ramstage/arch/x86/breakpoint.o
+    CC         ramstage/arch/x86/c_start.o
+    CC         ramstage/arch/x86/cf9_reset.o
+    CC         ramstage/arch/x86/cpu.o
+    CC         ramstage/arch/x86/cpu_common.o
+    CC         ramstage/arch/x86/dma.o
+    CC         ramstage/arch/x86/ebda.o
+    CC         ramstage/arch/x86/exception.o
+    CC         ramstage/arch/x86/idt.o
+    CC         ramstage/arch/x86/ioapic.o
+    CC         ramstage/arch/x86/memcpy.o
+    CC         ramstage/arch/x86/memmove_32.o
+    CC         ramstage/arch/x86/memset.o
+    CC         ramstage/arch/x86/mmap_boot.o
+    CC         ramstage/arch/x86/null_breakpoint.o
+    CC         ramstage/arch/x86/post.o
+    CC         ramstage/arch/x86/rdrand.o
+    CC         ramstage/arch/x86/smbios.o
+    CC         ramstage/arch/x86/stack_canary_breakpoint.o
+    CC         ramstage/arch/x86/tables.o
+    CC         ramstage/arch/x86/timestamp.o
+    CC         ramstage/arch/x86/wakeup.o
+    CC         ramstage/acpi/acpi.o
+    CC         ramstage/acpi/acpi_apic.o
+    CC         ramstage/acpi/acpi_dmar.o
+    CC         ramstage/acpi/acpi_hpet.o
+    CC         ramstage/acpi/acpi_pm.o
+    CC         ramstage/acpi/acpigen.o
+    CC         ramstage/acpi/acpigen_dptf.o
+    CC         ramstage/acpi/acpigen_dsm.o
+    CC         ramstage/acpi/acpigen_pci.o
+    CC         ramstage/acpi/acpigen_pci_root_resource_producer.o
+    CC         ramstage/acpi/acpigen_ps2_keybd.o
+    CC         ramstage/acpi/acpigen_usb.o
+    CC         ramstage/acpi/device.o
+    CC         ramstage/acpi/fadt_filler.o
+    CC         ramstage/acpi/gnvs.o
+    CC         ramstage/acpi/pld.o
+    CC         ramstage/acpi/sata.o
+    CC         ramstage/acpi/soundwire.o
+    GCC        ramstage/cb-config.o
+    CP         ramstage/arch/x86/memlayout.ld
+.    CP         ramstage/lib/program.ld
+    GCC        ramstage/libgfxinit/common/dyncpu/hw-gfx-gma-config.o
+    GCC        ramstage/libgfxinit/common/haswell_shared/hw-gfx-gma-connectors-ddi.o
+    GCC        ramstage/libgfxinit/common/haswell_shared/hw-gfx-gma-connectors.o
+    GCC        ramstage/libgfxinit/common/haswell_shared/hw-gfx-gma-ddi_phy_stub.o
+    GCC        ramstage/libgfxinit/common/haswell_shared/hw-gfx-gma-port_detect.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-dp_aux_ch.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-dp_defs.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-dp_dual_mode.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-dp_info.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-dp_training.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-edid.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-framebuffer_filler.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-config_helpers.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-connector_info.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-display_probing.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-dp_aux_ch.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-dp_aux_request.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-dp_dual_mode.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-dp_info.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-i2c.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-panel.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-pch-fdi.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-pch-sideband.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-pch-transcoder.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-pch-vga.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-pch.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-pcode.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-pipe_setup.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-registers.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma-transcoder.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-gma.o
+    GCC        ramstage/libgfxinit/common/hw-gfx-i2c.o
+    GCC        ramstage/libgfxinit/common/hw-gfx.o
+    GCC        ramstage/libgfxinit/common/skylake/hw-gfx-gma-connectors-ddi-buffers.o
+    GCC        ramstage/libgfxinit/common/skylake/hw-gfx-gma-ddi_phy.o
+    GCC        ramstage/libgfxinit/common/skylake/hw-gfx-gma-plls-dpll.o
+    GCC        ramstage/libgfxinit/common/skylake/hw-gfx-gma-plls-dpll_0.o
+.    GCC        ramstage/libgfxinit/common/skylake/hw-gfx-gma-plls.o
+    GCC        ramstage/libgfxinit/common/skylake/hw-gfx-gma-power_and_clocks.o
+    GCC        ramstage/libgfxinit/common/skylake/hw-gfx-gma-spll.o
+    GCC        ramstage/libhwbase/ada/dynamic_mmio/hw-mmio_range.o
+    GCC        ramstage/libhwbase/common/direct/hw-pci-dev.o
+    GCC        ramstage/libhwbase/common/hw-mmio_regs.o
+    GCC        ramstage/libhwbase/common/hw-pci-mmconf.o
+    GCC        ramstage/libhwbase/common/hw-pci.o
+    GCC        ramstage/libhwbase/common/hw-port_io.o
+    GCC        ramstage/libhwbase/common/hw-sub_regs.o
+    GCC        ramstage/libhwbase/common/hw-time.o
+    GCC        ramstage/libhwbase/common/hw.o
+    GCC        ramstage/libhwbase/debug/hw-debug.o
+    GCC        ramstage/libhwbase/common/hw-config.o
+    GCC        ramstage/mainboard/lenovo/yoga710/gma-mainboard.o
+    CC+STRIP   src/lib/cbfs_master_header.c
+    IASL       build/dsdt.aml
+    CC         postcar/mainboard/lenovo/yoga710/static.o
+    CC         postcar/acpi/acpi_pm.o
+dsdt.asl     28:    Name (RBUF, ResourceTemplate ()
+Remark   2173 -             ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PERC._CRS)
+
+dsdt.asl    183:  Name (MCRS, ResourceTemplate ()
+Remark   2173 -           ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0._CRS)
+
+dsdt.asl    321:   Name (BUF0, ResourceTemplate ()
+Remark   2173 -            ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.PDRC._CRS)
+
+dsdt.asl    448:  OperationRegion (PREG, SystemMemory, GADD (Arg0), 4)
+Remark   2173 -                      ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.GRXS)
+
+dsdt.asl    458:  OperationRegion (PREG, SystemMemory, GADD (Arg0), 4)
+Remark   2173 -                      ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.GTXS)
+
+dsdt.asl    467:  OperationRegion (PREG, SystemMemory, GADD (Arg0), 4)
+Remark   2173 -                      ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.STXS)
+
+dsdt.asl    476:  OperationRegion (PREG, SystemMemory, GADD (Arg0), 4)
+Remark   2173 -                      ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.CTXS)
+
+dsdt.asl    485:  OperationRegion (PREG, SystemMemory, GADD (Arg0), 4)
+Remark   2173 -                      ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.GPMO)
+
+dsdt.asl    495:  OperationRegion (PREG, SystemMemory, GADD (Arg0), 4)
+Remark   2173 -                      ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.GTXE)
+
+dsdt.asl    505:  OperationRegion (PREG, SystemMemory, GADD (Arg0), 4)
+Remark   2173 -                      ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.GRXE)
+
+dsdt.asl    515:  OperationRegion (PREG, SystemMemory, GADD (Arg0), 4)
+Remark   2173 -                      ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.GSCI)
+
+dsdt.asl   1071:  Name (UUID, ToUUID ("A69F886E-6CEB-4594-A41F-7B5DCE24C553"))
+Remark   2184 -                                       Unknown UUID string ^ 
+
+dsdt.asl   1102:  Name (IQAA, Package () {
+Remark   2173 -           ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.IRQM)
+
+dsdt.asl   1107:  Name (IQAP, Package () {
+Remark   2173 -           ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.IRQM)
+
+dsdt.asl   1112:  Name (IQBA, Package () {
+Remark   2173 -           ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.IRQM)
+
+dsdt.asl   1117:  Name (IQBP, Package () {
+Remark   2173 -           ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.IRQM)
+
+dsdt.asl   1122:  Name (IQCA, Package () {
+Remark   2173 -           ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.IRQM)
+
+dsdt.asl   1127:  Name (IQCP, Package () {
+Remark   2173 -           ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.IRQM)
+
+dsdt.asl   1132:  Name (IQDA, Package () {
+Remark   2173 -           ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.IRQM)
+
+dsdt.asl   1137:  Name (IQDP, Package () {
+Remark   2173 -           ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.IRQM)
+
+dsdt.asl   1421:  OperationRegion (PCRD, SystemMemory, GPCR (Arg0, Arg1) + Arg2, 4)
+Remark   2173 -                      ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.RPCR)
+
+dsdt.asl   1430:  OperationRegion (PCRD, SystemMemory, GPCR (Arg0, Arg1) + Arg2, 4)
+Remark   2173 -                      ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.APCR)
+
+dsdt.asl   1440:  OperationRegion (PCRD, SystemMemory, GPCR (Arg0, Arg1) + Arg2, 4)
+Remark   2173 -                      ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.OPCR)
+
+dsdt.asl   1450:  OperationRegion (PCRD, SystemMemory, GPCR (Arg0, Arg1) + Arg2, 4)
+Remark   2173 -                      ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.WPCR)
+
+dsdt.asl   1665:  OperationRegion (PSCR, SystemMemory, (Arg2 << 16) + Local0, 0x10)
+Remark   2173 -                      ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.UPWE)
+
+dsdt.asl   1795:    Name (PCKG, Package (0x01)
+Remark   2173 -             ^ Creation of named objects within a method is highly inefficient, use globals or method local variables instead (\_SB.PCI0.XHCI.RHUB.GPLD)
+
+
+Intel ACPI Component Architecture
+ASL+ Optimizing Compiler/Disassembler version 20250807
+Copyright (c) 2000 - 2025 Intel Corporation
+
+coreboot toolchain v2025-10-19_4a3cc37cbd
+ASL Input:     dsdt.asl -   42028 bytes   1130 keywords      0 source lines
+AML Output:    dsdt.aml -   12342 bytes    594 opcodes     536 named objects
+
+Compilation successful. 0 Errors, 0 Warnings, 26 Remarks, 555 Optimizations, 7 Constants Folded
+    IASL       3150 warning types were ignored!
+    CC         postcar/arch/x86/boot.o
+    IASL       build/dsdt.aml disassembled correctly.
+    CC         postcar/arch/x86/cf9_reset.o
+    CC         postcar/arch/x86/cpu_common.o
+    CC         postcar/arch/x86/exit_car.o
+    CC         postcar/arch/x86/gdt_init.o
+    CC         postcar/arch/x86/memcpy.o
+    CP         postcar/arch/x86/memlayout.ld
+    CC         postcar/arch/x86/memmove_32.o
+    CC         postcar/arch/x86/memset.o
+    CC         postcar/arch/x86/mmap_boot.o
+    CC         postcar/arch/x86/post.o
+    CC         postcar/arch/x86/postcar.o
+    CC         postcar/arch/x86/timestamp.o
+    CC         postcar/commonlib/bsd/cbfs_mcache.o
+    CC         postcar/commonlib/bsd/cbfs_private.o
+    CC         postcar/commonlib/bsd/gcd.o
+    CC         postcar/commonlib/bsd/ipchksum.o
+    CC         postcar/commonlib/bsd/lz4_wrapper.o
+    CC         postcar/commonlib/bsd/string.o
+    CC         postcar/commonlib/iobuf.o
+    CC         postcar/commonlib/list.o
+    CC         postcar/commonlib/mem_pool.o
+    CC         postcar/commonlib/region.o
+    CC         postcar/console/console.o
+    CC         postcar/console/die.o
+    CC         postcar/console/init.o
+    CC         postcar/console/post.o
+    CC         postcar/console/printk.o
+    CC         postcar/console/vsprintf.o
+    CC         postcar/console/vtxprintf.o
+    CC         postcar/cpu/intel/common/common_init.o
+    CC         postcar/cpu/x86/lapic/boot_cpu.o
+    CC         postcar/cpu/x86/lapic/lapic.o
+    CC         postcar/cpu/x86/mtrr/debug.o
+    CC         postcar/cpu/x86/mtrr/earlymtrr.o
+.    CC         postcar/cpu/x86/mtrr/mtrrlib.o
+    CC         postcar/cpu/x86/pae/pgtbl.o
+    CC         postcar/cpu/x86/smm/tseg_region.o
+    CC         postcar/cpu/x86/tsc/delay_tsc.o
+    CC         postcar/device/device_const.o
+    CC         postcar/device/pci_early.o
+    CC         postcar/device/pci_ops.o
+    CC         postcar/drivers/i2c/designware/dw_i2c.o
+    CC         postcar/drivers/intel/fsp2_0/hand_off_block.o
+    CC         postcar/drivers/intel/fsp2_0/header_display.o
+    CC         postcar/drivers/pc80/pc/i8254.o
+    CC         postcar/drivers/pc80/rtc/mc146818rtc.o
+    CC         postcar/drivers/pc80/rtc/mc146818rtc_boot.o
+    CC         postcar/drivers/spi/bitbang.o
+    CC         postcar/drivers/spi/boot_device_rw_nommap.o
+    CC         postcar/drivers/spi/flashconsole.o
+    CC         postcar/drivers/spi/spi-generic.o
+    CC         postcar/drivers/spi/spi_flash.o
+    CC         postcar/lib/boot_device.o
+    CC         postcar/lib/bootmode.o
+    CC         postcar/lib/cbfs.o
+    CC         postcar/lib/cbmem_common.o
+    CC         postcar/lib/cbmem_console.o
+    CC         postcar/lib/crc_byte.o
+    CC         postcar/lib/delay.o
+    CC         postcar/lib/ext_stage_cache.o
+    CC         postcar/lib/fmap.o
+    CC         postcar/lib/gcc.o
+    CC         postcar/lib/halt.o
+    CC         postcar/lib/hexdump.o
+    CC         postcar/lib/identity.o
+    CC         postcar/lib/imd.o
+    CC         postcar/lib/imd_cbmem.o
+    CC         postcar/lib/libgcc.o
+    CC         postcar/lib/lzma.o
+    CC         postcar/lib/lzmadecode.o
+    CC         postcar/lib/memchr.o
+    CC         postcar/lib/memcmp.o
+    CC         postcar/lib/prog_loaders.o
+    CC         postcar/lib/prog_ops.o
+    CP         postcar/lib/program.ld
+    CC         postcar/lib/reset.o
+    CC         postcar/lib/rmodule.o
+    CC         postcar/lib/romstage_handoff.o
+.    CC         postcar/lib/string.o
+    CC         postcar/lib/timestamp.o
+    CC         postcar/lib/version.o
+    CC         postcar/security/memory/memory.o
+    CC         postcar/soc/intel/common/block/chip/chip.o
+    CC         postcar/soc/intel/common/block/cpu/car/exit_car.o
+    CC         postcar/soc/intel/common/block/fast_spi/fast_spi.o
+    CC         postcar/soc/intel/common/block/fast_spi/fast_spi_flash.o
+    CC         postcar/soc/intel/common/block/gspi/gspi.o
+    CC         postcar/soc/intel/common/block/i2c/i2c.o
+    CC         postcar/soc/intel/common/block/lpss/lpss.o
+    CC         postcar/soc/intel/common/block/pmc/pmclib.o
+    CC         postcar/soc/intel/common/block/smbus/tco.o
+    CC         postcar/soc/intel/common/block/smm/smm.o
+    CC         postcar/soc/intel/common/block/spi/spi.o
+    CC         postcar/soc/intel/common/block/systemagent/memmap.o
+    CC         postcar/soc/intel/common/block/systemagent/systemagent_early.o
+    CC         postcar/soc/intel/common/block/timer/timer.o
+    CC         postcar/soc/intel/common/block/uart/uart.o
+    CC         postcar/soc/intel/common/reset.o
+    CC         postcar/soc/intel/skylake/gspi.o
+    CC         postcar/soc/intel/skylake/i2c.o
+    CC         postcar/soc/intel/skylake/spi.o
+    CC         postcar/soc/intel/skylake/uart.o
+    CC+STRIP   src/cpu/intel/fit/fit_table.c
+    HOSTCC     cbfstool/cbfstool (link)
+Using built-in specs.
+COLLECT_GCC=gcc
+COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/10/lto-wrapper
+OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa:hsa
+OFFLOAD_TARGET_DEFAULT=1
+Target: x86_64-linux-gnu
+Configured with: ../src/configure -v --with-pkgversion='Debian 10.2.1-6' --with-bugurl=file:///usr/share/doc/gcc-10/README.Bugs --enable-languages=c,ada,c++,go,brig,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-10 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-10-Km9U7s/gcc-10-10.2.1/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-10-Km9U7s/gcc-10-10.2.1/debian/tmp-gcn/usr,hsa --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-mutex
+Thread model: posix
+Supported LTO compression algorithms: zlib zstd
+gcc version 10.2.1 20210110 (Debian 10.2.1-6) 
+MAKEFLAGS=rRs -j8  --no-print-directory
+COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/10/:/usr/lib/gcc/x86_64-linux-gnu/10/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/10/:/usr/lib/gcc/x86_64-linux-gnu/
+LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/10/:/usr/lib/gcc/x86_64-linux-gnu/10/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/10/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/10/../../../:/lib/:/usr/lib/
+COLLECT_GCC_OPTIONS='-v' '-o' 'build/util/cbfstool/cbfstool' '-mtune=generic' '-march=x86-64'
+ /usr/lib/gcc/x86_64-linux-gnu/10/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/10/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/10/lto-wrapper -plugin-opt=-fresolution=/tmp/ccdCIqjp.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o build/util/cbfstool/cbfstool /usr/lib/gcc/x86_64-linux-gnu/10/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/10/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/10/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/10 -L/usr/lib/gcc/x86_64-linux-gnu/10/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/10/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/10/../../.. build/util/cbfstool/cbfstool.o build/util/cbfstool/common.o build/util/cbfstool/cbfs_image.o build/util/cbfstool/cbfs-mkstage.o build/util/cbfstool/cbfs-mkpayload.o build/util/cbfstool/elfheaders.o build/util/cbfstool/rmodule.o build/util/cbfstool/xdr.o build/util/cbfstool/partitioned_file.o build/util/cbfstool/platform_fixups.o build/util/cbfstool/cbfs_private.o build/util/cbfstool/fsp_relocate.o build/util/cbfstool/fmap.o build/util/cbfstool/kv_pair.o build/util/cbfstool/valstr.o build/util/cbfstool/linux_trampoline.o build/util/cbfstool/cbfs-payload-linux.o build/util/cbfstool/compress.o build/util/cbfstool/lz4.o build/util/cbfstool/lz4hc.o build/util/cbfstool/lz4frame.o build/util/cbfstool/xxhash.o build/util/cbfstool/lz4_wrapper.o build/util/cbfstool/lzma.o build/util/cbfstool/LzFind.o build/util/cbfstool/LzmaDec.o build/util/cbfstool/LzmaEnc.o /home/Moh_Kaos/coreboot-710/coreboot/build/util/vboot_lib/libvboot_host.a -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/10/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/10/../../../x86_64-linux-gnu/crtn.o
+    CC         bootblock/mainboard/lenovo/yoga710/static.o
+    CC         bootblock/acpi/acpi_pm.o
+    CC         bootblock/arch/x86/boot.o
+    CP         bootblock/arch/x86/bootblock.ld
+    CP         bootblock/arch/x86/car.ld
+COLLECT_GCC_OPTIONS='-v' '-o' 'build/util/cbfstool/cbfstool' '-mtune=generic' '-march=x86-64'
+    CC         bootblock/arch/x86/cf9_reset.o
+    CC         bootblock/arch/x86/cpu_common.o
+    CC         bootblock/arch/x86/memcpy.o
+    CP         bootblock/arch/x86/memlayout.ld
+    CC         bootblock/arch/x86/memmove_32.o
+    CC         bootblock/arch/x86/memset.o
+    CC         bootblock/arch/x86/mmap_boot.o
+    CC         bootblock/arch/x86/post.o
+    CC         bootblock/arch/x86/timestamp.o
+    CC         bootblock/arch/x86/walkcbfs.o
+.    CC         bootblock/commonlib/bsd/cbfs_mcache.o
+    CC         bootblock/commonlib/bsd/cbfs_private.o
+    CC         bootblock/commonlib/bsd/gcd.o
+    CC         bootblock/commonlib/bsd/ipchksum.o
+    CC         bootblock/commonlib/bsd/string.o
+    CC         bootblock/commonlib/bsd/lz4_wrapper.o
+    CC         bootblock/commonlib/iobuf.o
+    CC         bootblock/commonlib/list.o
+    CC         bootblock/commonlib/mem_pool.o
+    CC         bootblock/commonlib/region.o
+    CC         bootblock/console/console.o
+    CC         bootblock/console/die.o
+    CC         bootblock/console/init.o
+    CC         bootblock/console/post.o
+    CC         bootblock/console/printk.o
+    CC         bootblock/console/vsprintf.o
+    CC         bootblock/console/vtxprintf.o
+    CC         bootblock/cpu/intel/common/common_init.o
+    CC         bootblock/cpu/intel/fit/fit.o
+    CC         bootblock/cpu/intel/microcode/microcode.o
+    CC         bootblock/cpu/x86/lapic/boot_cpu.o
+    CC         bootblock/cpu/x86/lapic/lapic.o
+    CC         bootblock/cpu/x86/mtrr/debug.o
+    CC         bootblock/cpu/x86/mtrr/earlymtrr.o
+    CC         bootblock/cpu/x86/mtrr/mtrrlib.o
+    CC         bootblock/cpu/x86/name/name.o
+    CC         bootblock/cpu/x86/pae/pgtbl.o
+    CC         bootblock/cpu/x86/tsc/delay_tsc.o
+    CC         bootblock/device/device_const.o
+    CC         bootblock/device/i2c.o
+    CC         bootblock/device/mmio.o
+    CC         bootblock/device/pci_early.o
+    CC         bootblock/device/pci_ops.o
+    CC         bootblock/drivers/i2c/designware/dw_i2c.o
+    CC         bootblock/drivers/pc80/pc/i8254.o
+    CC         bootblock/drivers/pc80/rtc/mc146818rtc.o
+    CC         bootblock/drivers/pc80/rtc/mc146818rtc_boot.o
+    CC         bootblock/drivers/spi/bitbang.o
+    CC         bootblock/drivers/spi/boot_device_rw_nommap.o
+    CC         bootblock/drivers/spi/flashconsole.o
+    CC         bootblock/drivers/spi/spi-generic.o
+    CC         bootblock/drivers/spi/spi_flash.o
+    CC         bootblock/ec/acpi/ec.o
+    CC         bootblock/ec/intel/board_id.o
+    CC         bootblock/lib/boot_device.o
+    CC         bootblock/lib/bootblock.o
+    CC         bootblock/lib/bootmode.o
+    CC         bootblock/lib/cbfs.o
+    CC         bootblock/lib/cbmem_console.o
+    CC         bootblock/lib/crc_byte.o
+    CC         bootblock/lib/delay.o
+    CC         bootblock/lib/fmap.o
+    CC         bootblock/lib/gcc.o
+    CC         bootblock/lib/gpio.o
+    CC         bootblock/lib/halt.o
+    CC         bootblock/lib/hexdump.o
+    CC         bootblock/lib/identity.o
+.    CC         bootblock/lib/libgcc.o
+    CC         bootblock/lib/master_header_pointer.o
+    CC         bootblock/lib/memchr.o
+    CC         bootblock/lib/memcmp.o
+    CC         bootblock/lib/prog_loaders.o
+    CC         bootblock/lib/prog_ops.o
+    CP         bootblock/lib/program.ld
+    CC         bootblock/lib/reset.o
+    CC         bootblock/lib/string.o
+    CC         bootblock/lib/timestamp.o
+    CC         bootblock/lib/version.o
+    CC         bootblock/mainboard/lenovo/yoga710/gpio.o
+    CC         bootblock/soc/intel/common/block/chip/chip.o
+    CC         bootblock/soc/intel/common/block/cpu/car/car_lib.o
+    CC         bootblock/soc/intel/common/block/cpu/cpulib.o
+    CC         bootblock/soc/intel/common/block/fast_spi/fast_spi.o
+    CC         bootblock/soc/intel/common/block/fast_spi/fast_spi_flash.o
+    CC         bootblock/soc/intel/common/block/gpio/gpio.o
+    CC         bootblock/soc/intel/common/block/gpmr/gpmr.o
+    CC         bootblock/soc/intel/common/block/gspi/gspi.o
+    CC         bootblock/soc/intel/common/block/i2c/i2c.o
+    CC         bootblock/soc/intel/common/block/itss/itss.o
+    CC         bootblock/soc/intel/common/block/lpc/lpc_lib.o
+    CC         bootblock/soc/intel/common/block/lpss/lpss.o
+    CC         bootblock/soc/intel/common/block/p2sb/p2sb.o
+    CC         bootblock/soc/intel/common/block/p2sb/p2sblib.o
+    CC         bootblock/soc/intel/common/block/pcr/pcr.o
+    CC         bootblock/soc/intel/common/block/pmc/pmclib.o
+    CC         bootblock/soc/intel/common/block/rtc/rtc.o
+    CC         bootblock/soc/intel/common/block/smbus/smbus_early.o
+    CC         bootblock/soc/intel/common/block/smbus/smbuslib.o
+    CC         bootblock/soc/intel/common/block/smbus/spd_access.o
+    CC         bootblock/soc/intel/common/block/smbus/tco.o
+    CC         bootblock/soc/intel/common/block/smm/smm.o
+    CC         bootblock/soc/intel/common/block/spi/spi.o
+    CC         bootblock/soc/intel/common/block/systemagent/systemagent_early.o
+    CC         bootblock/soc/intel/common/block/timer/timer.o
+    CC         bootblock/soc/intel/common/block/uart/uart.o
+    CC         bootblock/soc/intel/common/reset.o
+    CC         bootblock/soc/intel/skylake/bootblock/bootblock.o
+    CC         bootblock/soc/intel/skylake/bootblock/pch.o
+    CC         bootblock/soc/intel/skylake/bootblock/report_platform.o
+    CC         bootblock/soc/intel/skylake/gpio.o
+    CC         bootblock/soc/intel/skylake/gspi.o
+    CC         bootblock/soc/intel/skylake/i2c.o
+    CC         bootblock/soc/intel/skylake/lpc.o
+    CC         bootblock/soc/intel/skylake/p2sb.o
+    CC         bootblock/soc/intel/skylake/pmutil.o
+    CC         bootblock/soc/intel/skylake/spi.o
+    CC         bootblock/soc/intel/skylake/uart.o
+    LINK       cbfs/fallback/romstage.debug
+.    BIND       ramstage/b__ramstage.adb
+    CONVERT    bootsplash.jpg
+    LINK       cbfs/fallback/postcar.debug
+    HOSTCC     cbfstool/ifittool.o
+    HOSTCC     cbfstool/fit.o
+    GCC        ramstage/b__ramstage.o
+    OBJCOPY    cbfs/fallback/romstage.elf
+    CC         ramstage/cpu/x86/mp_init.o
+    LINK       cbfs/fallback/bootblock.debug
+    OBJCOPY    ramstage/cpu/x86/smm/smmstub.manual
+    OBJCOPY    ramstage/cpu/x86/smm/smm.manual
+    OBJCOPY    ramstage/cpu/x86/sipi_vector.manual
+    HOSTCC     cbfstool/ifwitool.o
+    HOSTCC     cbfstool/cse_fpt.o
+    HOSTCC     cbfstool/cse_helpers.o
+    HOSTCC     cbfstool/fpt_hdr_20.o
+    HOSTCC     cbfstool/fpt_hdr_21.o
+    HOSTCC     cbfstool/cse_serger.o
+    HOSTCC     cbfstool/bpdt_1_6.o
+    HOSTCC     cbfstool/bpdt_1_7.o
+    HOSTCC     cbfstool/subpart_hdr_1.o
+    HOSTCC     cbfstool/subpart_hdr_2.o
+    HOSTCC     cbfstool/subpart_entry_1.o
+    HOSTCC     cbfstool/ifittool (link)
+    OBJCOPY    cbfs/fallback/bootblock.elf
+    HOSTCC     cbfstool/cse_fpt (link)
+    OBJCOPY    bootblock.raw.elf
+    OBJCOPY    bootblock.raw.bin
+    LINK       cbfs/fallback/ramstage.debug
+.    HOSTCC     cbfstool/cse_serger (link)
+    HOSTCC     cbfstool/ifwitool (link)
+#########.###....... done!
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/CustomizedDisplayLib/CustomizedDisplayLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/UefiDriverEntryPoint/UefiDriverEntryPoint.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/UefiHiiLib/UefiHiiLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/StackCheckLibNull/StackCheckLibNull.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/UefiLib/UefiLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/UefiHiiServicesLib/UefiHiiServicesLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/UefiRuntimeServicesTableLib/UefiRuntimeServicesTableLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/DxeHobListLib/DxeHobListLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/UefiBootServicesTableLib/UefiBootServicesTableLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/PeiDxeDebugLibReportStatusCode/PeiDxeDebugLibReportStatusCode.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseMemoryLibRepStr/BaseMemoryLibRepStr.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseLib/BaseLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BasePrintLib/BasePrintLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/UefiMemoryAllocationLib/UefiMemoryAllocationLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/UefiDevicePathLib/UefiDevicePathLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/DxePcdLib/DxePcdLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/RegisterFilterLibNull/RegisterFilterLibNull.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/DxeReportStatusCodeLib/DxeReportStatusCodeLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/DebugPrintErrorLevelLibHob/DebugPrintErrorLevelLibHob.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/DxeHobLib/DxeHobLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/PlatformBootManagerLib/PlatformBootManagerLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/BootLogoLib/BootLogoLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/UefiUsbLib/UefiUsbLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/Library/DxeIpIoLib/DxeIpIoLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiCpuPkg/Library/MpInitLib/DxeMpInitLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiCpuPkg/Library/MtrrLib/MtrrLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiCpuPkg/Library/AmdSvsmLibNull/AmdSvsmLibNull.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiCpuPkg/Library/MicrocodeLib/MicrocodeLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiCpuPkg/Library/CpuPageTableLib/CpuPageTableLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/DxeCapsuleLibNull/DxeCapsuleLibNull.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/VariablePolicyLib/VariablePolicyLibRuntimeDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/BaseVariableFlashInfoLib/BaseVariableFlashInfoLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/VarCheckLib/VarCheckLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/AuthVariableLibNull/AuthVariableLibNull.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Library/DxeTpmMeasurementLib/DxeTpmMeasurementLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/Library/DxeUdpIoLib/DxeUdpIoLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Library/Tpm2DeviceLibTcg2/Tpm2DeviceLibTcg2.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiCpuPkg/Library/BaseArchSupportLib/BaseArchSupportLib.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/StackCheckLibNull/StackCheckLibNull.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseCpuLib/BaseCpuLib.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/PlatformSupportLibNull/PlatformSupportLibNull.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BasePeCoffLib/BasePeCoffLib.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/CbParseLib/CbParseLib.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BasePeCoffExtraActionLibNull/BasePeCoffExtraActionLibNull.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseSafeIntLib/BaseSafeIntLib.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseDebugLibSerialPort/BaseDebugLibSerialPort.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/BaseSerialPortLib16550/BaseSerialPortLib16550.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BasePrintLib/BasePrintLib.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/DebugPrintErrorLevelLibHob/DebugPrintErrorLevelLibHob.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/PlatformHookLib/PlatformHookLib.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BasePciLibPciExpress/BasePciLibPciExpress.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/PayloadEntryHobLib/HobLib.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/DxeHobListLibNull/DxeHobListLibNull.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BasePciExpressLib/BasePciExpressLib.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseIoLibIntrinsic/BaseIoLibIntrinsic.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseMemoryLibRepStr/BaseMemoryLibRepStr.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseLib/BaseLib.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BasePcdLibNull/BasePcdLibNull.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/RegisterFilterLibNull/RegisterFilterLibNull.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/NonDiscoverableDeviceRegistrationLib/NonDiscoverableDeviceRegistrationLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/BaseBmpSupportLib/BaseBmpSupportLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/TcgPhysicalPresenceLibUefiPayload/DxeTcgPhysicalPresenceLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Library/Tpm12DeviceLibTcg/Tpm12DeviceLibTcg.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/LzmaCustomDecompressLib/LzmaCustomDecompressLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/ImagePropertiesRecordLib/ImagePropertiesRecordLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiCpuPkg/Library/CpuExceptionHandlerLib/DxeCpuExceptionHandlerLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/DebugAgentLibNull/DebugAgentLibNull.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseUefiDecompressLib/BaseUefiDecompressLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseCacheMaintenanceLib/BaseCacheMaintenanceLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/DxeExtractGuidedSectionLib/DxeExtractGuidedSectionLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiCpuPkg/Library/CcExitLibNull/CcExitLibNull.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/DxeHobListLibNull/DxeHobListLibNull.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/DxeCoreHobLib/DxeCoreHobLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/DxeCoreEntryPoint/DxeCoreEntryPoint.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/DxeCoreMemoryAllocationLib/DxeCoreMemoryAllocationLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BasePcdLibNull/BasePcdLibNull.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/PcAtChipsetPkg/Library/BaseIoApicLib/BaseIoApicLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiCpuPkg/Library/BaseXApicX2ApicLib/BaseXApicX2ApicLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseCpuLib/BaseCpuLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/DxeSecurityManagementLib/DxeSecurityManagementLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Library/HashInstanceLibSm3/HashInstanceLibSm3.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Library/HashInstanceLibSha512/HashInstanceLibSha512.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Library/HashInstanceLibSha384/HashInstanceLibSha384.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Library/HashInstanceLibSha256/HashInstanceLibSha256.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Library/HashInstanceLibSha1/HashInstanceLibSha1.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Library/Tpm2DeviceLibDTpm/Tpm2InstanceLibDTpm.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BasePeCoffLib/BasePeCoffLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/Tcg2PhysicalPresencePlatformLibUefipayload/DxeTcg2PhysicalPresenceLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Library/HashLibBaseCryptoRouter/HashLibBaseCryptoRouterDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BasePeCoffExtraActionLibNull/BasePeCoffExtraActionLibNull.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/Tcg2PhysicalPresencePlatformLibUefipayload/DxeTcg2PhysicalPresencePlatformLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Library/Tpm2CommandLib/Tpm2CommandLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/CbParseLib/CbParseLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Library/Tpm2DeviceLibRouter/Tpm2DeviceLibRouterDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Library/Tpm12CommandLib/Tpm12CommandLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/CryptoPkg/Library/BaseCryptLib/BaseCryptLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Library/Tpm12DeviceLibDTpm/Tpm12DeviceLibDTpm.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/CryptoPkg/Library/OpensslLib/OpensslLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/CryptoPkg/Library/IntrinsicLib/IntrinsicLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseSynchronizationLib/BaseSynchronizationLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/BaseRngLibTimerLib/BaseRngLibTimerLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/BaseSerialPortLib16550/BaseSerialPortLib16550.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/PlatformHookLib/PlatformHookLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/UefiScsiLib/UefiScsiLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/ShellPkg/Library/UefiShellNetwork1CommandsLib/UefiShellNetwork1CommandsLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/ShellPkg/Library/UefiShellDebug1CommandsLib/UefiShellDebug1CommandsLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/ShellPkg/Library/UefiShellInstall1CommandsLib/UefiShellInstall1CommandsLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/ShellPkg/Library/UefiShellDriver1CommandsLib/UefiShellDriver1CommandsLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/ShellPkg/Library/UefiShellLevel3CommandsLib/UefiShellLevel3CommandsLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/ShellPkg/Library/UefiShellLevel2CommandsLib/UefiShellLevel2CommandsLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/ShellPkg/Library/UefiShellLevel1CommandsLib/UefiShellLevel1CommandsLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseSafeIntLib/BaseSafeIntLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/ShellPkg/Library/UefiShellBcfgCommandLib/UefiShellBcfgCommandLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/ShellPkg/Library/UefiShellCommandLib/UefiShellCommandLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/ShellPkg/Library/UefiHandleParsingLib/UefiHandleParsingLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseOrderedCollectionRedBlackTreeLib/BaseOrderedCollectionRedBlackTreeLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/FrameBufferBltLib/FrameBufferBltLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/CfrHelpersLib/CfrHelpersLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/PciHostBridgeLib/PciHostBridgeLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/PciSegmentLibSegmentInfo/BasePciSegmentLibSegmentInfo.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BasePciLibPciExpress/BasePciLibPciExpress.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/PciSegmentInfoLibAcpiBoardInfo/PciSegmentInfoLibAcpiBoardInfo.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BasePciExpressLib/BasePciExpressLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/Library/DxeDpcLib/DxeDpcLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/AcpiTimerLib/AcpiTimerLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/DeviceManagerUiLib/DeviceManagerUiLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/BootMaintenanceManagerUiLib/BootMaintenanceManagerUiLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/BootManagerUiLib/BootManagerUiLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/UefiApplicationEntryPoint/UefiApplicationEntryPoint.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/FileExplorerLib/FileExplorerLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/UefiBootManagerLib/UefiBootManagerLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BasePerformanceLibNull/BasePerformanceLibNull.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BasePeCoffGetEntryPointLib/BasePeCoffGetEntryPointLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/DxeServicesTableLib/DxeServicesTableLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/DxeServicesLib/DxeServicesLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/VariablePolicyHelperLib/VariablePolicyHelperLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/Library/ResetSystemLib/ResetSystemLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/BaseIoLibIntrinsic/BaseIoLibIntrinsic.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/RuntimeDxeReportStatusCodeLib/RuntimeDxeReportStatusCodeLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/UefiRuntimeLib/UefiRuntimeLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/Library/DxeNetLib/DxeNetLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/ShellPkg/Library/UefiShellLib/UefiShellLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdePkg/Library/UefiFileHandleLib/UefiFileHandleLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Library/UefiSortLib/UefiSortLib.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/EbcDxe/EbcDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/OvmfPkg/SioBusDxe/SioBusDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/Disk/PartitionDxe/PartitionDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/PlatformDriOverrideDxe/PlatformDriOverrideDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/Disk/DiskIoDxe/DiskIoDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Pci/PciBusDxe/PciBusDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/MonotonicCounterRuntimeDxe/MonotonicCounterRuntimeDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/Acpi/AcpiTableDxe/AcpiTableDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Usb/UsbMouseDxe/UsbMouseDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Usb/UsbKbDxe/UsbKbDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/PCD/Dxe/Pcd.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Pci/UhciDxe/UhciDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/Disk/UnicodeCollation/EnglishDxe/EnglishDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiCpuPkg/CpuIo2Dxe/CpuIo2Dxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/Acpi/AcpiPlatformDxe/AcpiPlatformDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Pci/NonDiscoverablePciDeviceDxe/NonDiscoverablePciDeviceDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Isa/Ps2KeyboardDxe/Ps2KeyboardDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/PcAtChipsetPkg/PcatRealTimeClockRuntimeDxe/PcatRealTimeClockRuntimeDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiCpuPkg/CpuDxe/CpuDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/CapsuleRuntimeDxe/CapsuleRuntimeDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/Variable/RuntimeDxe/VariableRuntimeDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/DpcDxe/DpcDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Pci/NvmExpressDxe/NvmExpressDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Pci/EhciDxe/EhciDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Pci/XhciDxe/XhciDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Pci/UfsPciHcDxe/UfsPciHcDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/MemoryTest/NullMemoryTestDxe/NullMemoryTestDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Core/RuntimeDxe/RuntimeDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Sd/EmmcDxe/EmmcDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/Console/ConSplitterDxe/ConSplitterDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/AmdPcoSdhciDxe/AmdPcoSdhciDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Ata/AtaAtapiPassThru/AtaAtapiPassThru.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/SdMmcPciGliDxe/SdMmcPciGliDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/Acpi/BootGraphicsResourceTableDxe/BootGraphicsResourceTableDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Tcg/TcgConfigDxe/TcgConfigDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/UfsPlatformDxe/UfsPlatformDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Core/Dxe/DxeMain.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/PcAtChipsetPkg/HpetTimerDxe/HpetTimerDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/DevicePathDxe/DevicePathDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/ReportStatusCodeRouter/RuntimeDxe/ReportStatusCodeRouterRuntimeDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Scsi/ScsiDiskDxe/ScsiDiskDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/SecurityStubDxe/SecurityStubDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/FatPkg/EnhancedFatDxe/Fat.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Usb/UsbMassStorageDxe/UsbMassStorageDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Ufs/UfsPassThruDxe/UfsPassThruDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/SerialDxe/SerialDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Pci/SataControllerDxe/SataControllerDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/Console/GraphicsConsoleDxe/GraphicsConsoleDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/TimeDateSettingsDxe/TimeDateSettingsDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Scsi/ScsiBusDxe/ScsiBusDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/SetupBrowserDxe/SetupBrowserDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/GraphicsOutputDxe/GraphicsOutputDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Logo/LogoDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Sd/SdDxe/SdDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/HiiDatabaseDxe/HiiDatabaseDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Pci/SdMmcPciHcDxe/SdMmcPciHcDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/SmbiosDxe/SmbiosDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/Metronome/Metronome.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/CfrSetupMenuDxe/CfrSetupMenuDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/EcAcpiBatteryStatusDxe/EcAcpiBatteryStatusDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Isa/Ps2MouseDxe/Ps2MouseDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Pci/PciHostBridgeDxe/PciHostBridgeDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Ata/AtaBusDxe/AtaBusDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Bus/Usb/UsbBusDxe/UsbBusDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/WatchdogTimerDxe/WatchdogTimer.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/ResetSystemRuntimeDxe/ResetSystemRuntimeDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/BlSupportDxe/BlSupportDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/DisplayEngineDxe/DisplayEngineDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/Mtftp4Dxe/Mtftp4Dxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/SnpDxe/SnpDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/BdsDxe/BdsDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Application/BootManagerMenuApp/BootManagerMenuApp.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/Udp4Dxe/Udp4Dxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/TcpDxe/TcpDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/Dhcp4Dxe/Dhcp4Dxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Tcg/Tcg2Config/Tcg2ConfigDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/ArpDxe/ArpDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/UefiPayloadPkg/UefiPayloadEntry/UefiPayloadEntry.inf [IA32]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Universal/Console/ConPlatformDxe/ConPlatformDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/MnpDxe/MnpDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/ShellPkg/Application/Shell/Shell.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/UefiPxeBcDxe/UefiPxeBcDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/Ip4Dxe/Ip4Dxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/NetworkPkg/VlanConfigDxe/VlanConfigDxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/MdeModulePkg/Application/UiApp/UiApp.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/ShellPkg/DynamicCommand/TftpDynamicCommand/TftpDynamicCommand.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Tcg/Tcg2Dxe/Tcg2Dxe.inf [X64]
+Building ... /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/mrchromebox/SecurityPkg/Tcg/TcgDxe/TcgDxe.inf [X64]
+##################Build report can be found at /home/Moh_Kaos/coreboot-710/coreboot/payloads/external/edk2/workspace/Build/UefiPayloadPkgX64/UEFIPAYLOAD.txt
+
+- Done -
+Build end time: 17:01:41, Dec.08 2025
+Build total time: 00:02:05
+
+Success!
+Created CBFS (capacity = 6090724 bytes)
+    BOOTBLOCK
+    CBFS       cbfs_master_header
+    CBFS       cpu_microcode_blob.bin
+    CBFS       intel_fit
+    CBFS       fallback/romstage
+Image SIZE 8388608
+    CBFS       fallback/ramstage
+    CBFS       config
+    CBFS       revision
+    CBFS       build_info
+    CBFS       bootsplash.jpg
+    CBFS       fallback/dsdt.aml
+    CBFS       fspm.bin
+Image SIZE 8388608
+    CBFS       fsps.bin
+    CBFS       vbt.bin
+    CBFS       cmos_layout.bin
+    CBFS       fallback/postcar
+    CBFS       fallback/payload
+    DD         Adding Intel Firmware Descriptor
+    IFDTOOL    validate IFD against FMAP
+File build/coreboot.pre is 8388608 bytes
+    IFDTOOL    me.bin -> coreboot.pre
+File build/coreboot.pre is 8388608 bytes
+File build/me.bin is 2031616 bytes
+Adding build/me.bin as the Intel ME section of build/coreboot.pre
+Writing new image to build/coreboot.pre
+    IFDTOOL    Unlocking Management Engine
+File build/coreboot.pre is 8388608 bytes
+Writing new image to build/coreboot.pre
+    UPDATE-FIT set FIT pointer to table
+ COREBOOT    UPDATE-FIT Microcode
+    CBFS       coreboot.rom
+
+    FIT table:
+    Index  Type                 Addr             Size    
+         0 Microcode            0xffa310b0      0x00000000
+         1 Microcode            0xffa4b0b0      0x00000000
+         2 Microcode            0xffa650b0      0x00000000
+         3 Microcode            0xffa7f0b0      0x00000000
+
+    CBFSLAYOUT  coreboot.rom
+
+This image contains the following sections that can be manipulated with this tool:
+
+'SI_DESC' (size 4096, offset 0)
+'SI_ME' (size 2093056, offset 4096)
+'CONSOLE' (size 131072, offset 2097152)
+'RW_MRC_CACHE' (size 65536, offset 2228224)
+'COREBOOT' (CBFS, size 6090752, offset 2297856)
+
+It is possible to perform either the write action or the CBFS add/remove actions on every section listed above.
+To see the image's read-only sections as well, rerun with the -w option.
+    CBFSPRINT  coreboot.rom
+
+FMAP REGION: COREBOOT
+Name                           Offset     Type           Size   Comp
+cbfs_master_header             0x0        cbfs header        32 none
+cpu_microcode_blob.bin         0x80       microcode      424960 none
+intel_fit                      0x67cc0    intel_fit         176 none
+fallback/romstage              0x67dc0    stage           68576 none
+fallback/ramstage              0x78a00    stage          149707 LZMA (353092 decompressed)
+config                         0x9d340    raw              4562 LZMA (16213 decompressed)
+revision                       0x9e580    raw               780 none
+build_info                     0x9e8c0    raw               111 none
+bootsplash.jpg                 0x9e980    bootsplash      40318 none
+fallback/dsdt.aml              0xa8740    raw             12342 none
+cmos_layout.bin                0xab7c0    cmos_layout       240 none
+(empty)                        0xab900    null             1700 none
+fspm.bin                       0xabfc0    fsp            405504 none
+fsps.bin                       0x10f000   fsp            147442 LZ4  (188416 decompressed)
+vbt.bin                        0x133040   raw              2860 LZMA (8192 decompressed)
+fallback/postcar               0x133bc0   stage           54036 none
+fallback/payload               0x140f40   simple elf     930999 none
+(empty)                        0x224440   null          3799908 none
+bootblock                      0x5c3fc0   bootblock       45056 none
+
+Built lenovo/yoga710 (Yoga 710-14IKB)

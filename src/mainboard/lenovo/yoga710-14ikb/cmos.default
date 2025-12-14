@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: GPL-2.0-only
+
+boot_option=Normal
+debug_level=Warning
+power_on_after_fail=Disable
+nmi=Enable
+boot_first=HDD
+boot_second=USB
+boot_third=CD-ROM

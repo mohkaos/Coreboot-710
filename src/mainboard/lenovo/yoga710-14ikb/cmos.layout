@@ -1,0 +1,45 @@
+# SPDX-License-Identifier: GPL-2.0-only
+
+entries
+
+0          384       r       0        reserved_memory
+384          1       e       4        boot_option
+388          4       h       0        reboot_counter
+392          3       e       5        debug_level
+400          1       e       1        power_on_after_fail
+412          4       e       6        boot_first
+416          4       e       6        boot_second
+420          4       e       6        boot_third
+456          1       e       1        nmi
+728        256       h       0        user_data
+984          16      h       0        check_sum
+
+enumerations
+
+#ID  value   text
+1     0      Disable
+1     1      Enable
+4     0      Fallback
+4     1      Normal
+5     0      Emergency
+5     1      Alert
+5     2      Critical
+5     3      Error
+5     4      Warning
+5     5      Notice
+5     6      Info
+5     7      Debug
+6     0      Network
+6     1      HDD
+6     2      Floppy
+6     3      CD-ROM
+6     4      USB
+6     9      Fallback_Network
+6     10     Fallback_HDD
+6     11     Fallback_Floppy
+6     12     Fallback_CD-ROM
+6     13     Fallback_USB
+
+checksums
+
+checksum 392 983 984
